@@ -14,13 +14,18 @@ I build, maintain, and support reliable data pipelines and analytics solutions. 
 | Data engineering | ETL/ELT, data warehousing, ingestion, data modelling, migration |
 | Reliability | Data validation, monitoring, troubleshooting, SQL performance tuning |
 
-## Portfolio roadmap
+## Open-source portfolio
 
-I'm building original, reproducible data engineering projects using public or synthetic datasets.
+Explore four reproducible, MIT-licensed data engineering projects using synthetic datasets. Each includes source code, a runnable quickstart, automated tests, and contribution guidelines.
 
-- **Retail Data Platform** — incremental ingestion, layered transformations, data quality, and analytics-ready models.
-- **SQL Performance Lab** — query plans, indexing, and measurable performance comparisons.
-- **Pipeline Reliability Monitor** — run tracking, data checks, retries, and operational metrics.
+| Project | What it demonstrates |
+| --- | --- |
+| [Retail Lakehouse Pipeline](https://github.com/Vikram-Pagadala/retail-lakehouse-pipeline) | Bronze/Silver/Gold design, incremental ingestion, atomic checkpoints and safe retries |
+| [SQL Performance Lab](https://github.com/Vikram-Pagadala/sql-performance-lab) | Star schema, date-range filters, query plans and reproducible indexing experiments |
+| [Pipeline Reliability Monitor](https://github.com/Vikram-Pagadala/pipeline-reliability-monitor) | Pipeline run history, retries, SLA alerts and operational metrics |
+| [Data Contract Kit](https://github.com/Vikram-Pagadala/data-contract-kit) | CSV validation, data contracts, schema compatibility and drift detection |
+
+Suggestions, issues, forks, and pull requests are welcome. These are local demonstration projects, not proprietary production implementations.
 
 ## Open source
 
