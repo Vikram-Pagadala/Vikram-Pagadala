@@ -27,9 +27,23 @@ Explore four reproducible, MIT-licensed data engineering projects using syntheti
 
 Suggestions, issues, forks, and pull requests are welcome. These are local demonstration projects, not proprietary production implementations.
 
+## Management systems · interactive portfolio
+
+Fourteen open-source browser-local applications, each with a guided walkthrough, domain-specific dashboards and sample-data charts. Explore a system, try the workflows, then share ideas via its GitHub Discussions.
+
+| Operations | People & learning | Home & money |
+| --- | --- | --- |
+| [Wardline · Hospital](https://vikram-pagadala.github.io/hospital-management-system/) | [Flexdesk · Gym](https://vikram-pagadala.github.io/gym-management-system/) | [NestLedger · Home](https://vikram-pagadala.github.io/house-management-system/) |
+| [Harbour House · Hotel](https://vikram-pagadala.github.io/hotel-management-system/) | [CourseNest · Learning](https://vikram-pagadala.github.io/learning-management-system/) | [EstateTrail · Real Estate](https://vikram-pagadala.github.io/real-estate-management-system/) |
+| [SiteOps · Contractors](https://vikram-pagadala.github.io/contractor-management-system/) | [PeopleDesk · Employees](https://vikram-pagadala.github.io/employee-management-system/) | [CardAtlas · Cards](https://vikram-pagadala.github.io/credit-card-management-system/) |
+| [AxleTrack · Car Rental](https://vikram-pagadala.github.io/car-rental-management-system/) | [PayLedger · Payroll](https://vikram-pagadala.github.io/payroll-management-system/) | [PennyScope · Finance](https://vikram-pagadala.github.io/financial-management-system/) |
+|  | [Fieldwork · Freelancers](https://vikram-pagadala.github.io/freelancer-management-system/) | [LoanPath · Loans](https://vikram-pagadala.github.io/loan-management-system/) |
+
+These projects use sample records for education and exploration. No real personal, clinical, financial or payment data should be entered.
+
 ## Open source
 
-Aspiring open-source contributor. I'm looking forward to contributing to data engineering tools, documentation, and community projects.
+Open-source project maintainer. I welcome constructive feedback, reproducible bug reports, ideas and focused pull requests; beginners are welcome. I'm also exploring ways to contribute to data engineering tools and documentation.
 
 ## Connect
 
