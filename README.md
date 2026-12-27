@@ -31,13 +31,36 @@ Suggestions, issues, forks, and pull requests are welcome. These are local demon
 
 Fourteen open-source browser-local applications, each with a guided walkthrough, domain-specific dashboards and sample-data charts. Explore a system, try the workflows, then share ideas via its GitHub Discussions.
 
-| Operations | People & learning | Home & money |
-| --- | --- | --- |
-| <a href="https://vikram-pagadala.github.io/hospital-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/hospital-management-system/main/mark.svg" width="26" height="26" alt="" /> Wardline · Hospital</a> | <a href="https://vikram-pagadala.github.io/gym-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/gym-management-system/main/mark.svg" width="26" height="26" alt="" /> Flexdesk · Gym</a> | <a href="https://vikram-pagadala.github.io/house-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/house-management-system/main/mark.svg" width="26" height="26" alt="" /> NestLedger · Home</a> |
-| <a href="https://vikram-pagadala.github.io/hotel-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/hotel-management-system/main/mark.svg" width="26" height="26" alt="" /> Harbour House · Hotel</a> | <a href="https://vikram-pagadala.github.io/learning-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/learning-management-system/main/mark.svg" width="26" height="26" alt="" /> CourseNest · Learning</a> | <a href="https://vikram-pagadala.github.io/real-estate-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/real-estate-management-system/main/mark.svg" width="26" height="26" alt="" /> EstateTrail · Real Estate</a> |
-| <a href="https://vikram-pagadala.github.io/contractor-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/contractor-management-system/main/mark.svg" width="26" height="26" alt="" /> SiteOps · Contractors</a> | <a href="https://vikram-pagadala.github.io/employee-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/employee-management-system/main/mark.svg" width="26" height="26" alt="" /> PeopleDesk · Employees</a> | <a href="https://vikram-pagadala.github.io/credit-card-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/credit-card-management-system/main/mark.svg" width="26" height="26" alt="" /> CardAtlas · Cards</a> |
-| <a href="https://vikram-pagadala.github.io/car-rental-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/car-rental-management-system/main/mark.svg" width="26" height="26" alt="" /> AxleTrack · Car Rental</a> | <a href="https://vikram-pagadala.github.io/payroll-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/payroll-management-system/main/mark.svg" width="26" height="26" alt="" /> PayLedger · Payroll</a> | <a href="https://vikram-pagadala.github.io/financial-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/financial-management-system/main/mark.svg" width="26" height="26" alt="" /> PennyScope · Finance</a> |
-|  | <a href="https://vikram-pagadala.github.io/freelancer-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/freelancer-management-system/main/mark.svg" width="26" height="26" alt="" /> Fieldwork · Freelancers</a> | <a href="https://vikram-pagadala.github.io/loan-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/loan-management-system/main/mark.svg" width="26" height="26" alt="" /> LoanPath · Loans</a> |
+<table>
+<thead><tr><th width="33%" align="center">Operations</th><th width="33%" align="center">People &amp; learning</th><th width="33%" align="center">Home &amp; money</th></tr></thead>
+<tbody>
+<tr>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/hospital-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/hospital-management-system/main/mark.svg" width="42" height="42" alt="Wardline logo"><br><strong>Wardline</strong></a><br><sub>Hospital</sub></td>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/gym-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/gym-management-system/main/mark.svg" width="42" height="42" alt="Flexdesk logo"><br><strong>Flexdesk</strong></a><br><sub>Gym</sub></td>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/house-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/house-management-system/main/mark.svg" width="42" height="42" alt="NestLedger logo"><br><strong>NestLedger</strong></a><br><sub>Home</sub></td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/hotel-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/hotel-management-system/main/mark.svg" width="42" height="42" alt="Harbour House logo"><br><strong>Harbour House</strong></a><br><sub>Hotel</sub></td>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/learning-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/learning-management-system/main/mark.svg" width="42" height="42" alt="CourseNest logo"><br><strong>CourseNest</strong></a><br><sub>Learning</sub></td>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/real-estate-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/real-estate-management-system/main/mark.svg" width="42" height="42" alt="EstateTrail logo"><br><strong>EstateTrail</strong></a><br><sub>Real Estate</sub></td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/contractor-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/contractor-management-system/main/mark.svg" width="42" height="42" alt="SiteOps logo"><br><strong>SiteOps</strong></a><br><sub>Contractors</sub></td>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/employee-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/employee-management-system/main/mark.svg" width="42" height="42" alt="PeopleDesk logo"><br><strong>PeopleDesk</strong></a><br><sub>Employees</sub></td>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/credit-card-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/credit-card-management-system/main/mark.svg" width="42" height="42" alt="CardAtlas logo"><br><strong>CardAtlas</strong></a><br><sub>Cards</sub></td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/car-rental-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/car-rental-management-system/main/mark.svg" width="42" height="42" alt="AxleTrack logo"><br><strong>AxleTrack</strong></a><br><sub>Car Rental</sub></td>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/payroll-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/payroll-management-system/main/mark.svg" width="42" height="42" alt="PayLedger logo"><br><strong>PayLedger</strong></a><br><sub>Payroll</sub></td>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/financial-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/financial-management-system/main/mark.svg" width="42" height="42" alt="PennyScope logo"><br><strong>PennyScope</strong></a><br><sub>Finance</sub></td>
+</tr>
+<tr>
+<td align="center" valign="middle"></td>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/freelancer-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/freelancer-management-system/main/mark.svg" width="42" height="42" alt="Fieldwork logo"><br><strong>Fieldwork</strong></a><br><sub>Freelancers</sub></td>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/loan-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/loan-management-system/main/mark.svg" width="42" height="42" alt="LoanPath logo"><br><strong>LoanPath</strong></a><br><sub>Loans</sub></td>
+</tr>
+</tbody>
+</table>
 
 These projects use sample records for education and exploration. No real personal, clinical, financial or payment data should be entered.
 
