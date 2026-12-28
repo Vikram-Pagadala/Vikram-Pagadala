@@ -1,8 +1,21 @@
-# Hi, I'm Vikram Pagadala 👋
+# Vikram Pagadala 👋
 
 **Data Engineer at Wipro | Microsoft Fabric | Azure Data Factory | SQL & Python**
 
-I build, maintain, and support reliable data pipelines and analytics solutions. My focus is transforming raw data into trustworthy, analytics-ready datasets through scalable ETL/ELT workflows, robust data modelling, and performance optimization.
+I build and support reliable data pipelines and analytics solutions, from raw ingestion to analytics-ready datasets. I maintain independent open-source data engineering and AI tooling projects, and I'm building a local tech community through practical learning in Vijayawada.
+
+[LinkedIn](https://www.linkedin.com/in/vikrampagadala/) · [Community events](https://luma.com/user/Vikram_pagadala) · [Workshop lab guide](WORKSHOP.md)
+
+## Start here
+
+| Interested in | Recommended starting point |
+| --- | --- |
+| Reliable data pipelines | [Retail Lakehouse Pipeline](https://github.com/Vikram-Pagadala/retail-lakehouse-pipeline) · run an idempotent ingestion lab |
+| AI-assisted development | [Codex Instruction Audit](https://github.com/Vikram-Pagadala/codex-instruction-audit) · review project instructions before running an agent |
+| Data quality for AI | [Gemini Structured Output Check](https://github.com/Vikram-Pagadala/gemini-structured-output-check) · validate saved outputs; [HF Dataset Card Check](https://github.com/Vikram-Pagadala/hf-dataset-card-check) · review local sample metadata |
+| Learn and contribute together | [Workshop lab guide](WORKSHOP.md) · setup, exercises, tests and a responsible first-contribution workflow |
+
+No API credits or paid accounts are needed for these local labs.
 
 ## Technical focus
 
@@ -82,9 +95,19 @@ Fourteen open-source browser-local applications, each with a guided walkthrough,
 
 These projects use sample records for education and exploration. No real personal, clinical, financial or payment data should be entered.
 
-## Open source
+## Open-source collaboration
 
-Open-source project maintainer. I welcome constructive feedback, reproducible bug reports, ideas and focused pull requests; beginners are welcome. I'm also exploring ways to contribute to data engineering tools and documentation.
+I welcome constructive feedback, reproducible bug reports, ideas and focused pull requests. Contributors have already improved several community projects. Here are a few reviewed, tested and merged changes:
+
+| Contribution | Credit |
+| --- | --- |
+| [Optional directory exclusions · Codex Instruction Audit](https://github.com/Vikram-Pagadala/codex-instruction-audit/pull/3) | [@Hiue259](https://github.com/Hiue259) |
+| [Versioned JSON reporting · HF Dataset Card Check](https://github.com/Vikram-Pagadala/hf-dataset-card-check/pull/3) | [@Hiue259](https://github.com/Hiue259) |
+| [Stale attempt alerts · Pipeline Reliability Monitor](https://github.com/Vikram-Pagadala/pipeline-reliability-monitor/pull/9) | [@theworker02](https://github.com/theworker02) |
+| [Source-line diagnostics · ElevenLabs Pronunciation Check](https://github.com/Vikram-Pagadala/elevenlabs-pronunciation-check/pull/3) | [@YousufJumani](https://github.com/YousufJumani) |
+| [Shot-ID filtering · Higgsfield Motion Board](https://github.com/Vikram-Pagadala/higgsfield-motion-board/pull/3) | [@JETSlN](https://github.com/JETSlN) |
+
+**Want to contribute?** Start with a project's CONTRIBUTING.md and open issues, confirm that no one is already working on the same fix, and include synthetic examples and passing tests. Beginners can use the [workshop lab guide](WORKSHOP.md). I also participate in upstream issue discussions in the data-engineering ecosystem. Contributions to independent tools are not contributions to the named providers' official products.
 
 ## Connect
 
