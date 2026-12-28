@@ -27,6 +27,24 @@ Explore four reproducible, MIT-licensed data engineering projects using syntheti
 
 Suggestions, issues, forks, and pull requests are welcome. These are local demonstration projects, not proprietary production implementations.
 
+## AI ecosystem · open-source developer tools
+
+Nine independent, offline Python tools for AI-assisted development, data validation, and creative workflows. Each includes an MIT license, reproducible examples, tests, and a contributor roadmap. No API keys required. These are community-built tools, not official products or integrations of the named providers.
+
+| Ecosystem | Project | Use case |
+| --- | --- | --- |
+| Codex | [codex-instruction-audit](https://github.com/Vikram-Pagadala/codex-instruction-audit) | Audit instruction scopes, overrides, and potential contradictions |
+| Claude Code | [claude-hook-inspector](https://github.com/Vikram-Pagadala/claude-hook-inspector) | Inspect hook settings without executing commands |
+| Grok | [grok-evidence-ledger](https://github.com/Vikram-Pagadala/grok-evidence-ledger) | Review claims, citation completeness, and source provenance |
+| Gemini | [gemini-structured-output-check](https://github.com/Vikram-Pagadala/gemini-structured-output-check) | Validate structured JSON and NDJSON against local contracts |
+| Cursor | [cursor-rule-audit](https://github.com/Vikram-Pagadala/cursor-rule-audit) | Inspect rule configuration and path coverage |
+| Hugging Face | [hf-dataset-card-check](https://github.com/Vikram-Pagadala/hf-dataset-card-check) | Audit dataset metadata, split counts, and schema |
+| Runway | [runway-shot-continuity](https://github.com/Vikram-Pagadala/runway-shot-continuity) | Check shot timing and scene continuity before video production |
+| Higgsfield | [higgsfield-motion-board](https://github.com/Vikram-Pagadala/higgsfield-motion-board) | Plan camera movement, framing, and pacing with shot cards |
+| ElevenLabs | [elevenlabs-pronunciation-check](https://github.com/Vikram-Pagadala/elevenlabs-pronunciation-check) | Preflight pronunciation dictionaries for structural issues |
+
+Start with the README quickstart, explore the ROADMAP, or contribute a focused improvement through an issue or pull request.
+
 ## Management systems · interactive portfolio
 
 Fourteen open-source browser-local applications, each with a guided walkthrough, domain-specific dashboards and sample-data charts. Explore a system, try the workflows, then share ideas via its GitHub Discussions.
