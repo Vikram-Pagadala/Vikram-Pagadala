@@ -16,7 +16,7 @@ Reliable data pipelines, practical AI tools, and open-source learning.
 <tr>
 <td align="center" width="33%"><strong>04</strong><br><a href="#open-source-portfolio">Data engineering labs</a></td>
 <td align="center" width="33%"><strong>09</strong><br><a href="#ai-ecosystem--open-source-developer-tools">AI developer tools</a></td>
-<td align="center" width="33%"><strong>14</strong><br><a href="#management-systems--interactive-portfolio">Interactive applications</a></td>
+<td align="center" width="33%"><strong>18</strong><br><a href="#management-systems--interactive-portfolio">Interactive applications</a></td>
 </tr>
 </table>
 
@@ -60,40 +60,45 @@ These are independent community projects, not official products or integrations 
 
 ## Management systems · interactive portfolio
 
-Fourteen interactive applications with domain-specific dashboards, guided walkthroughs, light/dark themes, responsive layouts and sample-data workflows. Select an app icon to explore it live.
+Eighteen interactive applications with domain-specific dashboards, guided walkthroughs, light/dark themes and browser-local workflows. Each includes privacy-safe, user-initiated WhatsApp drafts: review the generic message and choose whether to send in WhatsApp. Select an app icon to explore it live.
 
 <table>
-<thead><tr><th width="33%" align="center">Operations</th><th width="33%" align="center">People &amp; learning</th><th width="33%" align="center">Home &amp; money</th></tr></thead>
+<thead><tr><th width="33%" align="center">Operations</th><th width="33%" align="center">People &amp; learning</th><th width="33%" align="center">Home, money &amp; security</th></tr></thead>
 <tbody>
 <tr>
 <td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/hospital-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/hospital-management-system/main/mark.svg" width="48" height="48" alt="Wardline logo"><br><strong>Wardline</strong></a><br><sub>Hospital</sub></td>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/gym-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/gym-management-system/main/mark.svg" width="48" height="48" alt="Flexdesk logo"><br><strong>Flexdesk</strong></a><br><sub>Gym</sub></td>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/school-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/school-management-system/main/mark.svg" width="48" height="48" alt="Bellgrove logo"><br><strong>Bellgrove</strong></a><br><sub>School</sub></td>
 <td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/house-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/house-management-system/main/mark.svg" width="48" height="48" alt="NestLedger logo"><br><strong>NestLedger</strong></a><br><sub>Home</sub></td>
 </tr>
 <tr>
 <td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/hotel-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/hotel-management-system/main/mark.svg" width="48" height="48" alt="Harbour House logo"><br><strong>Harbour House</strong></a><br><sub>Hotel</sub></td>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/learning-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/learning-management-system/main/mark.svg" width="48" height="48" alt="CourseNest logo"><br><strong>CourseNest</strong></a><br><sub>Learning</sub></td>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/college-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/college-management-system/main/mark.svg" width="48" height="48" alt="CampusLoom logo"><br><strong>CampusLoom</strong></a><br><sub>College</sub></td>
 <td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/real-estate-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/real-estate-management-system/main/mark.svg" width="48" height="48" alt="EstateTrail logo"><br><strong>EstateTrail</strong></a><br><sub>Real Estate</sub></td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/hostel-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/hostel-management-system/main/mark.svg" width="48" height="48" alt="StayNest logo"><br><strong>StayNest</strong></a><br><sub>PG &amp; Hostel</sub></td>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/learning-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/learning-management-system/main/mark.svg" width="48" height="48" alt="CourseNest logo"><br><strong>CourseNest</strong></a><br><sub>Learning</sub></td>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/credit-card-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/credit-card-management-system/main/mark.svg" width="48" height="48" alt="CardAtlas logo"><br><strong>CardAtlas</strong></a><br><sub>Cards</sub></td>
 </tr>
 <tr>
 <td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/contractor-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/contractor-management-system/main/mark.svg" width="48" height="48" alt="SiteOps logo"><br><strong>SiteOps</strong></a><br><sub>Contractors</sub></td>
 <td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/employee-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/employee-management-system/main/mark.svg" width="48" height="48" alt="PeopleDesk logo"><br><strong>PeopleDesk</strong></a><br><sub>Employees</sub></td>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/credit-card-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/credit-card-management-system/main/mark.svg" width="48" height="48" alt="CardAtlas logo"><br><strong>CardAtlas</strong></a><br><sub>Cards</sub></td>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/financial-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/financial-management-system/main/mark.svg" width="48" height="48" alt="PennyScope logo"><br><strong>PennyScope</strong></a><br><sub>Finance</sub></td>
 </tr>
 <tr>
 <td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/car-rental-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/car-rental-management-system/main/mark.svg" width="48" height="48" alt="AxleTrack logo"><br><strong>AxleTrack</strong></a><br><sub>Car Rental</sub></td>
 <td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/payroll-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/payroll-management-system/main/mark.svg" width="48" height="48" alt="PayLedger logo"><br><strong>PayLedger</strong></a><br><sub>Payroll</sub></td>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/financial-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/financial-management-system/main/mark.svg" width="48" height="48" alt="PennyScope logo"><br><strong>PennyScope</strong></a><br><sub>Finance</sub></td>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/loan-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/loan-management-system/main/mark.svg" width="48" height="48" alt="LoanPath logo"><br><strong>LoanPath</strong></a><br><sub>Loans</sub></td>
 </tr>
 <tr>
-<td align="center" valign="middle"></td>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/gym-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/gym-management-system/main/mark.svg" width="48" height="48" alt="Flexdesk logo"><br><strong>Flexdesk</strong></a><br><sub>Gym</sub></td>
 <td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/freelancer-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/freelancer-management-system/main/mark.svg" width="48" height="48" alt="Fieldwork logo"><br><strong>Fieldwork</strong></a><br><sub>Freelancers</sub></td>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/loan-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/loan-management-system/main/mark.svg" width="48" height="48" alt="LoanPath logo"><br><strong>LoanPath</strong></a><br><sub>Loans</sub></td>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/password-manager/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/password-manager/main/mark.svg" width="48" height="48" alt="KeyHarbor logo"><br><strong>KeyHarbor</strong></a><br><sub>Password Vault</sub></td>
 </tr>
 </tbody>
 </table>
 
-All applications run locally in the browser with sample records. Do not enter real personal, clinical, financial or payment data. Each repository welcomes feature ideas and discussion.
+All applications run locally in the browser with sample records. Do not enter real personal, clinical, student, financial or payment data. KeyHarbor is an educational, unaudited encrypted sample vault; do not use real credentials. Its WhatsApp link shares only the public project URL. Each repository welcomes feature ideas and discussion.
 
 ## Workshops & community
 
@@ -114,6 +119,7 @@ I welcome constructive feedback, reproducible reports and focused contributions.
 
 | Recent contribution | Contributor |
 | :--- | :--- |
+| [Cursor · documented glob patterns](https://github.com/Vikram-Pagadala/cursor-rule-audit/pull/4) | [@Nameisharisai](https://github.com/Nameisharisai) |
 | [HF Dataset Card Check · multi-file split profiling](https://github.com/Vikram-Pagadala/hf-dataset-card-check/pull/4) | [@GodBoii](https://github.com/GodBoii) |
 | [Gemini · array-length constraints](https://github.com/Vikram-Pagadala/gemini-structured-output-check/pull/3) | [@GodBoii](https://github.com/GodBoii) |
 | [Grok · human review status](https://github.com/Vikram-Pagadala/grok-evidence-ledger/pull/3) | [@GodBoii](https://github.com/GodBoii) |
