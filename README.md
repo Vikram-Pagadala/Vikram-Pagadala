@@ -8,7 +8,7 @@
 
 Reliable data pipelines, practical AI tools, and open-source learning.
 
-[LinkedIn](https://www.linkedin.com/in/vikrampagadala/) &nbsp;·&nbsp; [Community events](https://luma.com/user/Vikram_pagadala) &nbsp;·&nbsp; [Workshop guide](WORKSHOP.md)
+[LinkedIn](https://www.linkedin.com/in/vikrampagadala/) &nbsp;·&nbsp; [Speaker profile](https://sessionize.com/vikram-pagadala/) &nbsp;·&nbsp; [Community events](https://luma.com/user/Vikram_pagadala) &nbsp;·&nbsp; [Workshop guide](WORKSHOP.md)
 
 </div>
 
@@ -20,9 +20,24 @@ Reliable data pipelines, practical AI tools, and open-source learning.
 </tr>
 </table>
 
+<div align="center">
+<strong>31 public projects</strong> &nbsp;·&nbsp; <a href="#open-source-collaboration"><strong>21 merged community PRs</strong></a> &nbsp;·&nbsp; <strong>10 contributing developers</strong><br>
+<sub>Portfolio snapshot · 30 December 2026</sub>
+</div>
+
 ## About
 
 I build and support reliable data pipelines and analytics solutions, from ingestion to analytics-ready datasets. Outside my professional work, I maintain independent open-source projects and bring students, developers and founders together for practical tech learning in Vijayawada, India.
+
+## Start here
+
+| Explore | What you can do |
+| :--- | :--- |
+| [Data engineering](#open-source-portfolio) | Run a reproducible Bronze → Silver → Gold pipeline and explore reliability, SQL performance and data contracts. |
+| [AI developer tools](#ai-ecosystem--open-source-developer-tools) | Validate instructions, structured outputs and creative workflow files locally. |
+| [Interactive applications](#management-systems--interactive-portfolio) | Try a live application, explore its features and suggest improvements. |
+| [Workshops & community](#workshops--community) | Pick a hands-on exercise or connect at an independent meetup. |
+| [Contribute](#contribute) | Reproduce an issue, improve a test or share a feature idea. |
 
 ## Technical focus
 
@@ -60,7 +75,7 @@ These are independent community projects, not official products or integrations 
 
 ## Management systems · interactive portfolio
 
-Eighteen interactive applications with domain-specific dashboards, guided walkthroughs, light/dark themes and browser-local workflows. Each includes privacy-safe, user-initiated WhatsApp drafts: review the generic message and choose whether to send in WhatsApp. Select an app icon to explore it live.
+Eighteen interactive applications with domain-specific dashboards, guided walkthroughs, light/dark themes and browser-local workflows. Seventeen systems also include staff, shifts, leave and illustrative payroll workflows. Each includes privacy-safe, user-initiated WhatsApp drafts: review the generic message and choose whether to send in WhatsApp. Select an app icon to explore it live.
 
 <table>
 <thead><tr><th width="33%" align="center">Operations</th><th width="33%" align="center">People &amp; learning</th><th width="33%" align="center">Home, money &amp; security</th></tr></thead>
@@ -111,32 +126,58 @@ All applications run locally in the browser with sample records. Do not enter re
 | Responsible AI data | [Validate JSON outputs](https://github.com/Vikram-Pagadala/gemini-structured-output-check) and [profile local dataset metadata](https://github.com/Vikram-Pagadala/hf-dataset-card-check) |
 | First open-source contribution | [Follow the contribution workflow](WORKSHOP.md#make-a-meaningful-first-contribution) |
 
-Upcoming independent community meetups: **[Vijayawada AI & Tech Builders](https://luma.com/user/Vikram_pagadala)**.
+**[Vijayawada AI & Tech Builders Meetup | New Year, New Ideas](https://luma.com/8no0rr00)**  
+1 January 2027 · 4:00–5:30 PM IST · Vijayawada · independent community meetup.  
+[All community events](https://luma.com/user/Vikram_pagadala) · [Speaker profile](https://sessionize.com/vikram-pagadala/)
 
 ## Open-source collaboration
 
-I welcome constructive feedback, reproducible reports and focused contributions. Here are selected improvements reviewed, tested and merged into my repositories.
+I welcome constructive feedback, reproducible reports and focused contributions. Here are the community improvements reviewed, tested and merged into my public project repositories.
 
-| Recent contribution | Contributor |
-| :--- | :--- |
-| [Cursor · documented glob patterns](https://github.com/Vikram-Pagadala/cursor-rule-audit/pull/4) | [@Nameisharisai](https://github.com/Nameisharisai) |
-| [HF Dataset Card Check · multi-file split profiling](https://github.com/Vikram-Pagadala/hf-dataset-card-check/pull/4) | [@GodBoii](https://github.com/GodBoii) |
-| [Gemini · array-length constraints](https://github.com/Vikram-Pagadala/gemini-structured-output-check/pull/3) | [@GodBoii](https://github.com/GodBoii) |
-| [Grok · human review status](https://github.com/Vikram-Pagadala/grok-evidence-ledger/pull/3) | [@GodBoii](https://github.com/GodBoii) |
-| [Runway · unused-scene warning](https://github.com/Vikram-Pagadala/runway-shot-continuity/pull/3) | [@Yheo-Nr1](https://github.com/Yheo-Nr1) |
-| [Codex · directory exclusions](https://github.com/Vikram-Pagadala/codex-instruction-audit/pull/3) | [@Hiue259](https://github.com/Hiue259) |
-| [Pipeline Monitor · stale attempt alerts](https://github.com/Vikram-Pagadala/pipeline-reliability-monitor/pull/9) | [@theworker02](https://github.com/theworker02) |
-| [ElevenLabs · source-line diagnostics](https://github.com/Vikram-Pagadala/elevenlabs-pronunciation-check/pull/3) | [@YousufJumani](https://github.com/YousufJumani) |
-| [Higgsfield · shot-ID filtering](https://github.com/Vikram-Pagadala/higgsfield-motion-board/pull/3) | [@JETSlN](https://github.com/JETSlN) |
+**21 merged PRs from 10 community contributors** (9 data engineering, 12 AI developer tools; as of 30 December 2026). Thank you to everyone who helped improve these projects.
+
+| Merged PR | Improvement | Contributor |
+| :--- | :--- | :--- |
+| [Claude Hook Inspector #3](https://github.com/Vikram-Pagadala/claude-hook-inspector/pull/3) | filter displayed findings without changing validation | [@Hiue259](https://github.com/Hiue259) |
+| [Codex Instruction Audit #4](https://github.com/Vikram-Pagadala/codex-instruction-audit/pull/4) | export SARIF review findings | [@Hiue259](https://github.com/Hiue259) |
+| [Cursor Rule Audit #4](https://github.com/Vikram-Pagadala/cursor-rule-audit/pull/4) | Document glob examples and verify matching behavior | [@Nameisharisai](https://github.com/Nameisharisai) |
+| [HF Dataset Card Check #4](https://github.com/Vikram-Pagadala/hf-dataset-card-check/pull/4) | Profile explicitly supplied shards with one row limit per split | [@GodBoii](https://github.com/GodBoii) |
+| [Runway Shot Continuity #3](https://github.com/Vikram-Pagadala/runway-shot-continuity/pull/3) | warn about unused scenes | [@Yheo-Nr1](https://github.com/Yheo-Nr1) |
+| [Grok Evidence Ledger #3](https://github.com/Vikram-Pagadala/grok-evidence-ledger/pull/3) | Preserve explicit human review status separately from citation findings | [@GodBoii](https://github.com/GodBoii) |
+
+<details>
+<summary>More merged community contributions (15)</summary>
+
+| Merged PR | Improvement | Contributor |
+| :--- | :--- | :--- |
+| [Gemini Structured Output Check #3](https://github.com/Vikram-Pagadala/gemini-structured-output-check/pull/3) | Support inclusive minimum and maximum array lengths | [@GodBoii](https://github.com/GodBoii) |
+| [Higgsfield Motion Board #3](https://github.com/Vikram-Pagadala/higgsfield-motion-board/pull/3) | Filter motion-board cards by shot ID | [@JETSlN](https://github.com/JETSlN) |
+| [Pipeline Reliability Monitor #9](https://github.com/Vikram-Pagadala/pipeline-reliability-monitor/pull/9) | Flag stale pipeline attempts independently of SLA alerts | [@theworker02](https://github.com/theworker02) |
+| [HF Dataset Card Check #3](https://github.com/Vikram-Pagadala/hf-dataset-card-check/pull/3) | add versioned JSON dataset-card report | [@Hiue259](https://github.com/Hiue259) |
+| [ElevenLabs Pronunciation Check #3](https://github.com/Vikram-Pagadala/elevenlabs-pronunciation-check/pull/3) | Add opt-in source line diagnostics | [@YousufJumani](https://github.com/YousufJumani) |
+| [Cursor Rule Audit #3](https://github.com/Vikram-Pagadala/cursor-rule-audit/pull/3) | add optional finding-code counts | [@Hiue259](https://github.com/Hiue259) |
+| [Codex Instruction Audit #3](https://github.com/Vikram-Pagadala/codex-instruction-audit/pull/3) | allow literal directory exclusions | [@Hiue259](https://github.com/Hiue259) |
+| [Pipeline Reliability Monitor #8](https://github.com/Vikram-Pagadala/pipeline-reliability-monitor/pull/8) | Export logical run summaries as CSV | [@GodBoii](https://github.com/GodBoii) |
+| [Pipeline Reliability Monitor #7](https://github.com/Vikram-Pagadala/pipeline-reliability-monitor/pull/7) | explain CLI alert exit status in a local shell example | [@THEclaudi1](https://github.com/THEclaudi1) |
+| [SQL Performance Lab #6](https://github.com/Vikram-Pagadala/sql-performance-lab/pull/6) | Report index build duration separately from query timings | [@THEclaudi1](https://github.com/THEclaudi1) |
+| [Data Contract Kit #7](https://github.com/Vikram-Pagadala/data-contract-kit/pull/7) | demonstrate additive and breaking contract changes | [@THEclaudi1](https://github.com/THEclaudi1) |
+| [Retail Lakehouse Pipeline #6](https://github.com/Vikram-Pagadala/retail-lakehouse-pipeline/pull/6) | add regression coverage for unseen late change IDs | [@elmehdibajji45-lang](https://github.com/elmehdibajji45-lang) |
+| [Retail Lakehouse Pipeline #7](https://github.com/Vikram-Pagadala/retail-lakehouse-pipeline/pull/7) | add replay and recovery scenarios to README | [@elmehdibajji45-lang](https://github.com/elmehdibajji45-lang) |
+| [Pipeline Reliability Monitor #6](https://github.com/Vikram-Pagadala/pipeline-reliability-monitor/pull/6) | Add --pipeline filter to summary command | [@moaedsamer](https://github.com/moaedsamer) |
+| [Data Contract Kit #6](https://github.com/Vikram-Pagadala/data-contract-kit/pull/6) | Add regression tests for error truncation and redaction | [@moaedsamer](https://github.com/moaedsamer) |
+
+</details>
 
 I also participate in upstream technical discussions, including [OpenAI Codex](https://github.com/openai/codex/issues/60892#issuecomment-8157735189), [OpenAI Agents SDK](https://github.com/openai/openai-agents-python/issues/7054#issuecomment-8157744964), [ElevenLabs examples](https://github.com/elevenlabs/examples/issues/267#issuecomment-8157710993), and [dbt documentation](https://github.com/dbt-labs/docs.getdbt.com/issues/8777#issuecomment-8157722204). These are discussion contributions, not claims of accepted upstream code.
 
 ## Contribute
 
-1. Choose a project and read its CONTRIBUTING.md.
-2. Find an open issue or propose an improvement. Check for existing work before starting.
-3. Use synthetic fixtures and include the exact test commands and results in a focused pull request.
-4. Share feedback in the project's Discussions or issues.
+1. **Choose a project.** Read its README and CONTRIBUTING.md, and run the quickstart.
+2. **Find a focused task.** Check Issues for existing work and use Discussions to suggest a feature or share feedback.
+3. **Reproduce and test.** Use synthetic fixtures; include the exact commands and results in your pull request.
+4. **Open a PR.** Explain the problem, your changes, and any limitations. Small, useful contributions are welcome.
+
+**Review standard:** changes must meet the linked issue, preserve existing behavior, and pass relevant automated tests before merging.
 
 [Browse public repositories →](https://github.com/Vikram-Pagadala?tab=repositories) &nbsp;·&nbsp; [Start the workshop lab →](WORKSHOP.md)
 
