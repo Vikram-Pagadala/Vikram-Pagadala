@@ -21,7 +21,7 @@ Reliable data pipelines, practical AI tools, and open-source learning.
 </table>
 
 <div align="center">
-<strong>31 public projects</strong> &nbsp;·&nbsp; <a href="#open-source-collaboration"><strong>21 merged community PRs</strong></a> &nbsp;·&nbsp; <strong>10 contributing developers</strong><br>
+<strong>31 public projects</strong> &nbsp;·&nbsp; <a href="#open-source-collaboration"><strong>24 merged community PRs</strong></a> &nbsp;·&nbsp; <strong>13 contributing developers</strong><br>
 <sub>Portfolio snapshot · 30 December 2026</sub>
 </div>
 
@@ -134,22 +134,25 @@ All applications run locally in the browser with sample records. Do not enter re
 
 I welcome constructive feedback, reproducible reports and focused contributions. Here are the community improvements reviewed, tested and merged into my public project repositories.
 
-**21 merged PRs from 10 community contributors** (9 data engineering, 12 AI developer tools; as of 30 December 2026). Thank you to everyone who helped improve these projects.
+**24 merged PRs from 13 community contributors** (9 data engineering, 13 AI developer tools, 2 management systems; as of 30 December 2026). Thank you to everyone who helped improve these projects.
 
 | Merged PR | Improvement | Contributor |
 | :--- | :--- | :--- |
+| [Gemini Structured Output Check #4](https://github.com/Vikram-Pagadala/gemini-structured-output-check/pull/4) | Add opt-in property coverage for saved JSON and NDJSON responses | [@Eljees](https://github.com/Eljees) |
+| [NestLedger #7](https://github.com/Vikram-Pagadala/house-management-system/pull/7) | Filter maintenance history by calendar month and room | [@Pybsama](https://github.com/Pybsama) |
+| [CardAtlas #7](https://github.com/Vikram-Pagadala/credit-card-management-system/pull/7) | Check that an invalid saved entry discards the entire partial replay | [@MakaBaka67](https://github.com/MakaBaka67) |
 | [Claude Hook Inspector #3](https://github.com/Vikram-Pagadala/claude-hook-inspector/pull/3) | filter displayed findings without changing validation | [@Hiue259](https://github.com/Hiue259) |
 | [Codex Instruction Audit #4](https://github.com/Vikram-Pagadala/codex-instruction-audit/pull/4) | export SARIF review findings | [@Hiue259](https://github.com/Hiue259) |
 | [Cursor Rule Audit #4](https://github.com/Vikram-Pagadala/cursor-rule-audit/pull/4) | Document glob examples and verify matching behavior | [@Nameisharisai](https://github.com/Nameisharisai) |
-| [HF Dataset Card Check #4](https://github.com/Vikram-Pagadala/hf-dataset-card-check/pull/4) | Profile explicitly supplied shards with one row limit per split | [@GodBoii](https://github.com/GodBoii) |
-| [Runway Shot Continuity #3](https://github.com/Vikram-Pagadala/runway-shot-continuity/pull/3) | warn about unused scenes | [@Yheo-Nr1](https://github.com/Yheo-Nr1) |
-| [Grok Evidence Ledger #3](https://github.com/Vikram-Pagadala/grok-evidence-ledger/pull/3) | Preserve explicit human review status separately from citation findings | [@GodBoii](https://github.com/GodBoii) |
 
 <details>
-<summary>More merged community contributions (15)</summary>
+<summary>More merged community contributions (18)</summary>
 
 | Merged PR | Improvement | Contributor |
 | :--- | :--- | :--- |
+| [HF Dataset Card Check #4](https://github.com/Vikram-Pagadala/hf-dataset-card-check/pull/4) | Profile explicitly supplied shards with one row limit per split | [@GodBoii](https://github.com/GodBoii) |
+| [Runway Shot Continuity #3](https://github.com/Vikram-Pagadala/runway-shot-continuity/pull/3) | warn about unused scenes | [@Yheo-Nr1](https://github.com/Yheo-Nr1) |
+| [Grok Evidence Ledger #3](https://github.com/Vikram-Pagadala/grok-evidence-ledger/pull/3) | Preserve explicit human review status separately from citation findings | [@GodBoii](https://github.com/GodBoii) |
 | [Gemini Structured Output Check #3](https://github.com/Vikram-Pagadala/gemini-structured-output-check/pull/3) | Support inclusive minimum and maximum array lengths | [@GodBoii](https://github.com/GodBoii) |
 | [Higgsfield Motion Board #3](https://github.com/Vikram-Pagadala/higgsfield-motion-board/pull/3) | Filter motion-board cards by shot ID | [@JETSlN](https://github.com/JETSlN) |
 | [Pipeline Reliability Monitor #9](https://github.com/Vikram-Pagadala/pipeline-reliability-monitor/pull/9) | Flag stale pipeline attempts independently of SLA alerts | [@theworker02](https://github.com/theworker02) |
