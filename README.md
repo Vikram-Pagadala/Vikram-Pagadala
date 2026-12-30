@@ -48,59 +48,79 @@ I build and support reliable data pipelines and analytics solutions, from ingest
 
 ## Credentials & professional development
 
-[**View my digital credentials on Credly →**](https://www.credly.com/users/vikram-pagadala/badges/credly)
+A collection of 26 certifications, digital badges and professional learning credentials, grouped by subject and prioritized around data engineering, cloud and AI.
 
-Selected credentials from my public badge wallet:
+[**Credly badge wallet**](https://www.credly.com/users/vikram-pagadala/badges/credly) · [**LinkedIn licenses & certifications**](https://www.linkedin.com/in/vikrampagadala/details/certifications/)
 
-| Issuer | Credential |
-| :--- | :--- |
-| Microsoft | [Microsoft Certified: Azure Fundamentals](https://www.credly.com/badges/b57e1a5d-8e53-4465-b1c7-394b789c0a8e) |
-| Microsoft | [Microsoft Certified: Azure AI Fundamentals](https://www.credly.com/badges/bebcd247-cf1c-48e3-b7d5-be473b938987) |
-| Microsoft | [Microsoft Certified: Security, Compliance, and Identity Fundamentals](https://www.credly.com/badges/8b27845f-7fee-4dfc-81bc-eb22f8a18425) |
-| Google Cloud | [Create Your First Gemini Application](https://www.credly.com/badges/7816fd3c-7905-455b-ba59-481c34e5e580) |
-| Cisco | [Computer Hardware Basics](https://www.credly.com/badges/ddb0b905-20b0-4294-ba0a-cd92a2d16b78) |
-| IBM SkillsBuild | [Explore Emerging Tech](https://www.credly.com/badges/5da62083-8699-46f6-82e5-f46213d2d1fb) |
+### Data Engineering & Analytics
 
-See the full Credly wallet for issuer verification, issue dates and credential status.
+Database fundamentals, SQL querying and visualization.
 
-**Historical credential:** [Microsoft 365 Certified: Teams Administrator Associate](https://www.credly.com/badges/80172529-38a5-40cb-a57d-0864e95f0f30) (expired April 2023).
-
-<details>
-<summary><strong>Additional professional learning & credentials (19)</strong></summary>
-
-These are additional entries from my [LinkedIn licenses and certifications](https://www.linkedin.com/in/vikrampagadala/details/certifications/). Links open the original credential where available. Entries without an individual credential link are listed for transparency; they are not independently verified here or represented as Credly-issued badges.
-
-### Data, cloud & AI
-
-| Credential / course | Issuer listed | Issued | Evidence |
+| Credential / course | Issuer | Issued | Status |
 | :--- | :--- | :--- | :--- |
 | [Introduction to Databases and SQL Querying](https://skills.yourlearning.ibm.com/certificate/share/1eb0cde86cewogICJvYmplY3RUeXBlIiA6ICJBQ1RJVklUWSIsCiAgImxlYXJuZXJDTlVNIiA6ICIwOTk0NzY5UkVHIiwKICAib2JqZWN0SWQiIDogIlVSTC05NkNEM0ZGRkE4RTUiCn08c5701e481-10) | IBM | Feb 2024 | Credential link |
 | [Understanding Basic SQL Syntax](https://www.coursera.org/account/accomplishments/verify/ZTRKUCL345KK) | Coursera | Jul 2023 | Credential link |
+| Tableau Desktop | SmartInternz | Jul 2021 | Listed on LinkedIn |
+
+### Cloud Computing
+
+Azure fundamentals and cloud platform concepts.
+
+| Credential / course | Issuer | Issued | Status |
+| :--- | :--- | :--- | :--- |
+| [Microsoft Certified: Azure Fundamentals](https://www.credly.com/badges/b57e1a5d-8e53-4465-b1c7-394b789c0a8e) | Microsoft | Mar 2022 | Credly badge |
+| [Azure Cloud Computing](https://www.verzeo.com/certificateVerification?id=1986089201) | Verzeo | Jun 2022 | Credential link |
+
+### Artificial Intelligence & Productivity
+
+AI foundations, generative AI applications, responsible AI and Copilot workflows.
+
+| Credential / course | Issuer | Issued | Status |
+| :--- | :--- | :--- | :--- |
+| [Microsoft Certified: Azure AI Fundamentals](https://www.credly.com/badges/bebcd247-cf1c-48e3-b7d5-be473b938987) | Microsoft | Apr 2022 | Credly badge |
+| [Create Your First Gemini Application](https://www.credly.com/badges/7816fd3c-7905-455b-ba59-481c34e5e580) | Google Cloud | Dec 2026 | Credly badge |
 | [Career Essentials in Generative AI by Microsoft and LinkedIn](https://www.linkedin.com/learning/certificates/b14f6f9664c34da3f21a4c679134221bbe0c11d65b1ecf9ed8be8bc7f5c601ba/) | Microsoft | Feb 2024 | Credential link |
-| [Introduction to Artificial Intelligence](https://www.linkedin.com/learning/certificates/f98ff0fe5963589466f1d8a4a513dd6ea923011f98290254afb68a718b86b2f6/) | NASBA (LinkedIn Learning) | Feb 2024 | Credential link |
 | [What Is Generative AI](https://www.linkedin.com/learning/certificates/e4724659c7007d022ebb1ba47c53b6d59693e9f42f8eb516464a06667dbae138/) | LinkedIn | Feb 2024 | Credential link |
+| [Introduction to Artificial Intelligence](https://www.linkedin.com/learning/certificates/f98ff0fe5963589466f1d8a4a513dd6ea923011f98290254afb68a718b86b2f6/) | NASBA (LinkedIn Learning) | Feb 2024 | Credential link |
 | [Generative AI The Evolution of Thoughtful Online Search](https://www.linkedin.com/learning/certificates/684c0ec856d42d8f9ff4577400e0172a383bf1c50d7ff9b86e297b2c2185f5ad/) | LinkedIn | Feb 2024 | Credential link |
 | [Ethics in the Age of Generative AI](https://www.linkedin.com/learning/certificates/79baaa44ccf9a62273e6e543ef7bd914f12e8060ba95d117a79583ac20e04bda/) | Project Management Institute (LinkedIn Learning) | Feb 2024 | Credential link |
 | [Learning Microsoft 365 Copilot](https://www.linkedin.com/learning/certificates/5e3e70a85cc7dc4f988a7f469d8742a01133516ca4144a8973bfee6b04483cf7/) | LinkedIn | Feb 2024 | Credential link |
 | [Streamlining Your Work with Copilot](https://www.linkedin.com/learning/certificates/9e65bb54a10ffae510e98124ced5a8e8f52a7f290466f84af11a26ff73ac2c83/) | LinkedIn | Feb 2024 | Credential link |
-| [Azure Cloud Computing](https://www.verzeo.com/certificateVerification?id=1986089201) | Verzeo | Jun 2022 | Credential link |
-| Tableau Desktop | SmartInternz | Jul 2021 | Listed on LinkedIn |
 
-### Development, design & business
+### IT, Cybersecurity & Infrastructure
 
-| Credential / course | Issuer listed | Issued | Evidence |
+Security foundations, hardware, emerging technologies and collaboration administration.
+
+| Credential / course | Issuer | Issued | Status |
+| :--- | :--- | :--- | :--- |
+| [Microsoft Certified: Security, Compliance, and Identity Fundamentals](https://www.credly.com/badges/8b27845f-7fee-4dfc-81bc-eb22f8a18425) | Microsoft | Apr 2022 | Credly badge |
+| [Computer Hardware Basics](https://www.credly.com/badges/ddb0b905-20b0-4294-ba0a-cd92a2d16b78) | Cisco | Aug 2023 | Credly badge |
+| [Explore Emerging Tech](https://www.credly.com/badges/5da62083-8699-46f6-82e5-f46213d2d1fb) | IBM SkillsBuild | Apr 2022 | Credly badge |
+| [Certified Ethical Hacker (CEH) — course](https://ude.my/UC-c54a27bd-3674-4525-86C1-0d438773c637) | Udemy | Mar 2021 | Course completion, not EC-Council certification |
+| [Microsoft 365 Certified: Teams Administrator Associate](https://www.credly.com/badges/80172529-38a5-40cb-a57d-0864e95f0f30) | Microsoft | Apr 2022 | Credly · expired Apr 2023 |
+
+### Web Development & Creative Design
+
+Frontend development and visual design.
+
+| Credential / course | Issuer | Issued | Status |
 | :--- | :--- | :--- | :--- |
 | [HTML, CSS, & Bootstrap](https://www.udemy.com/certificate/UC-434a65b3-52d0-4551-b1ae-3ccd0b9ae21a/) | Udemy | Feb 2023 | Credential link |
-| [Certified Ethical Hacker (CEH) — course](https://ude.my/UC-c54a27bd-3674-4525-86C1-0d438773c637) | Udemy | Mar 2021 | Course completion, not EC-Council certification |
 | [Adobe Photoshop 2021](https://ude.my/UC-2168fc92-cbaf-4264-9ddd-19df49873720) | Udemy | Mar 2021 | Credential link |
 | [Adobe Photoshop 2020](https://ude.my/UC-58828da2-c25c-46e6-a14e-bff37efb23bf) | Udemy | Apr 2020 | Credential link |
-| Chegg Honor Code | Chegg Inc. | May 2021 | Listed on LinkedIn; course link only |
-| IAB Digital Marketing and Media Foundations Certification | IAB SEA+India | Dec 2019 | Listed on LinkedIn; generic verification page |
+
+### Business, Entrepreneurship & Professional Development
+
+Entrepreneurship, digital marketing and professional conduct.
+
+| Credential / course | Issuer | Issued | Status |
+| :--- | :--- | :--- | :--- |
 | MSME-SIYB | Ministry of Micro, Small and Medium Enterprises | Oct 2019 | Listed on LinkedIn |
 | Ni-Msme | Ministry of Micro, Small and Medium Enterprises | Nov 2018 | Listed on LinkedIn |
+| IAB Digital Marketing and Media Foundations Certification | IAB SEA+India | Dec 2019 | Listed on LinkedIn; generic verification page |
+| Chegg Honor Code | Chegg Inc. | May 2021 | Listed on LinkedIn; course link only |
 
-</details>
-
+*Credential names link directly to the original badge or certificate where available. Entries marked “Listed on LinkedIn” lack an individual verification link; course completions are distinct from professional certifications. Expired credentials are identified separately in their status.*
 
 ## Open-source portfolio
 
