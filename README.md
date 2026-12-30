@@ -8,7 +8,7 @@
 
 Reliable data pipelines, practical AI tools, and open-source learning.
 
-[LinkedIn](https://www.linkedin.com/in/vikrampagadala/) &nbsp;·&nbsp; [Speaker profile](https://sessionize.com/vikram-pagadala/) &nbsp;·&nbsp; [Community events](https://luma.com/user/Vikram_pagadala) &nbsp;·&nbsp; [Workshop guide](WORKSHOP.md)
+[LinkedIn](https://www.linkedin.com/in/vikrampagadala/) &nbsp;·&nbsp; [Credly credentials](https://www.credly.com/users/vikram-pagadala/badges/credly) &nbsp;·&nbsp; [Speaker profile](https://sessionize.com/vikram-pagadala/) &nbsp;·&nbsp; [Community events](https://luma.com/user/Vikram_pagadala) &nbsp;·&nbsp; [Workshop guide](WORKSHOP.md)
 
 </div>
 
@@ -45,6 +45,12 @@ I build and support reliable data pipelines and analytics solutions, from ingest
 | :--- | :--- | :--- |
 | Microsoft Fabric, OneLake, Lakehouse, Warehouse | SQL / T-SQL, Python, Git | Validation, monitoring, troubleshooting |
 | Azure Data Factory, Fabric Pipelines, Dataflows Gen2 | ETL / ELT, data modelling, warehousing, migration | Checkpoints, retries, SQL performance |
+
+## Credentials & professional development
+
+[**View my digital credentials on Credly →**](https://www.credly.com/users/vikram-pagadala/badges/credly)
+
+Explore my credential portfolio directly on Credly for issuer details and verification.
 
 ## Open-source portfolio
 
