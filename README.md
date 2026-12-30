@@ -50,7 +50,18 @@ I build and support reliable data pipelines and analytics solutions, from ingest
 
 [**View my digital credentials on Credly →**](https://www.credly.com/users/vikram-pagadala/badges/credly)
 
-Explore my credential portfolio directly on Credly for issuer details and verification.
+Selected credentials from my public badge wallet:
+
+| Issuer | Credential |
+| :--- | :--- |
+| Microsoft | Microsoft Certified: Azure Fundamentals |
+| Microsoft | Microsoft Certified: Azure AI Fundamentals |
+| Microsoft | Microsoft Certified: Security, Compliance, and Identity Fundamentals |
+| Google Cloud | Create Your First Gemini Application |
+| Cisco | Computer Hardware Basics |
+| IBM SkillsBuild | Explore Emerging Tech |
+
+See the full Credly wallet for issuer verification, issue dates and credential status.
 
 ## Open-source portfolio
 
