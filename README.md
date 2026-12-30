@@ -54,12 +54,12 @@ Selected credentials from my public badge wallet:
 
 | Issuer | Credential |
 | :--- | :--- |
-| Microsoft | Microsoft Certified: Azure Fundamentals |
-| Microsoft | Microsoft Certified: Azure AI Fundamentals |
-| Microsoft | Microsoft Certified: Security, Compliance, and Identity Fundamentals |
-| Google Cloud | Create Your First Gemini Application |
-| Cisco | Computer Hardware Basics |
-| IBM SkillsBuild | Explore Emerging Tech |
+| Microsoft | [Microsoft Certified: Azure Fundamentals](https://www.credly.com/badges/b57e1a5d-8e53-4465-b1c7-394b789c0a8e) |
+| Microsoft | [Microsoft Certified: Azure AI Fundamentals](https://www.credly.com/badges/bebcd247-cf1c-48e3-b7d5-be473b938987) |
+| Microsoft | [Microsoft Certified: Security, Compliance, and Identity Fundamentals](https://www.credly.com/badges/8b27845f-7fee-4dfc-81bc-eb22f8a18425) |
+| Google Cloud | [Create Your First Gemini Application](https://www.credly.com/badges/7816fd3c-7905-455b-ba59-481c34e5e580) |
+| Cisco | [Computer Hardware Basics](https://www.credly.com/badges/ddb0b905-20b0-4294-ba0a-cd92a2d16b78) |
+| IBM SkillsBuild | [Explore Emerging Tech](https://www.credly.com/badges/5da62083-8699-46f6-82e5-f46213d2d1fb) |
 
 See the full Credly wallet for issuer verification, issue dates and credential status.
 
