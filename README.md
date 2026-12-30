@@ -1,140 +1,41 @@
 <div align="center">
 
-<img src="./portfolio-banner.svg" alt="Vikram Pagadala — Data engineering, open-source AI tooling, and community workshops" width="100%">
+<img src="./portfolio-banner.svg" alt="Vikram Pagadala · Data Engineer · AI & Open Source" width="100%">
 
-# Vikram Pagadala
+<h3>Data Engineer at Wipro</h3>
 
-**Data Engineer at Wipro · Microsoft Fabric · Azure Data Factory · SQL & Python**
+<a href="https://www.linkedin.com/in/vikrampagadala/"><img src="./assets/connect-linkedin.svg" width="122" alt="LinkedIn"></a>
+<a href="https://github.com/Vikram-Pagadala?tab=repositories"><img src="./assets/connect-github.svg" width="122" alt="GitHub"></a>
+<a href="https://www.credly.com/users/vikram-pagadala/badges/credly"><img src="./assets/connect-credly.svg" width="122" alt="Credly"></a>
+<a href="https://sessionize.com/vikram-pagadala/"><img src="./assets/connect-sessionize.svg" width="122" alt="Sessionize"></a>
+<a href="https://luma.com/user/Vikram_pagadala"><img src="./assets/connect-luma.svg" width="122" alt="Luma"></a>
 
-Reliable data pipelines, practical AI tools, and open-source learning.
+<br>
 
-[LinkedIn](https://www.linkedin.com/in/vikrampagadala/) &nbsp;·&nbsp; [Credly credentials](https://www.credly.com/users/vikram-pagadala/badges/credly) &nbsp;·&nbsp; [Speaker profile](https://sessionize.com/vikram-pagadala/) &nbsp;·&nbsp; [Community events](https://luma.com/user/Vikram_pagadala) &nbsp;·&nbsp; [Workshop guide](WORKSHOP.md)
+[Data engineering](#open-source-portfolio) · [AI tools](#ai-ecosystem--open-source-developer-tools) · [Live apps](#management-systems--interactive-portfolio) · [Credentials](#credentials--professional-development) · [Community](#workshops--community)
 
-</div>
-
-<table>
-<tr>
-<td align="center" width="33%"><strong>04</strong><br><a href="#open-source-portfolio">Data engineering labs</a></td>
-<td align="center" width="33%"><strong>09</strong><br><a href="#ai-ecosystem--open-source-developer-tools">AI developer tools</a></td>
-<td align="center" width="33%"><strong>18</strong><br><a href="#management-systems--interactive-portfolio">Interactive applications</a></td>
-</tr>
-</table>
-
-<div align="center">
-<strong>31 public projects</strong> &nbsp;·&nbsp; <a href="#open-source-collaboration"><strong>26 merged community PRs</strong></a> &nbsp;·&nbsp; <strong>13 contributing developers</strong><br>
-<sub>Portfolio snapshot · 30 December 2026</sub>
 </div>
 
 ## About
 
-I build and support reliable data pipelines and analytics solutions, from ingestion to analytics-ready datasets. Outside my professional work, I maintain independent open-source projects and bring students, developers and founders together for practical tech learning in Vijayawada, India.
+Data Engineer · Microsoft Fabric · Azure · SQL & Python · Open-source maintainer · Community organizer
 
-## Start here
-
-| Explore | What you can do |
-| :--- | :--- |
-| [Data engineering](#open-source-portfolio) | Run a reproducible Bronze → Silver → Gold pipeline and explore reliability, SQL performance and data contracts. |
-| [AI developer tools](#ai-ecosystem--open-source-developer-tools) | Validate instructions, structured outputs and creative workflow files locally. |
-| [Interactive applications](#management-systems--interactive-portfolio) | Try a live application, explore its features and suggest improvements. |
-| [Workshops & community](#workshops--community) | Pick a hands-on exercise or connect at an independent meetup. |
-| [Contribute](#contribute) | Reproduce an issue, improve a test or share a feature idea. |
+<a href="https://github.com/Vikram-Pagadala?tab=repositories"><img src="./assets/portfolio-dashboard.svg" alt="33 public repositories · 31 featured projects · 27 credentials · 26 merged community PRs (30 December 2026); 4 data labs, 9 AI tools, 18 management apps" width="100%"></a>
 
 ## Technical focus
 
-| Data platforms | Engineering | Reliability |
-| :--- | :--- | :--- |
-| Microsoft Fabric, OneLake, Lakehouse, Warehouse | SQL / T-SQL, Python, Git | Validation, monitoring, troubleshooting |
-| Azure Data Factory, Fabric Pipelines, Dataflows Gen2 | ETL / ELT, data modelling, warehousing, migration | Checkpoints, retries, SQL performance |
-
-## Credentials & professional development
-
-A collection of 27 certifications, digital badges and professional learning credentials, grouped by subject and prioritized around data engineering, cloud and AI.
-
-[**Credly badge wallet**](https://www.credly.com/users/vikram-pagadala/badges/credly) · [**LinkedIn licenses & certifications**](https://www.linkedin.com/in/vikrampagadala/details/certifications/)
-
-### Data Engineering & Analytics
-
-Database fundamentals, SQL querying and visualization.
-
-| Credential / course | Issuer | Issued | Status |
-| :--- | :--- | :--- | :--- |
-| [Introduction to Databases and SQL Querying](https://skills.yourlearning.ibm.com/certificate/share/1eb0cde86cewogICJvYmplY3RUeXBlIiA6ICJBQ1RJVklUWSIsCiAgImxlYXJuZXJDTlVNIiA6ICIwOTk0NzY5UkVHIiwKICAib2JqZWN0SWQiIDogIlVSTC05NkNEM0ZGRkE4RTUiCn08c5701e481-10) | IBM | Feb 2024 | Credential link |
-| [Understanding Basic SQL Syntax](https://www.coursera.org/account/accomplishments/verify/ZTRKUCL345KK) | Coursera | Jul 2023 | Credential link |
-| Tableau Desktop | SmartInternz | Jul 2021 | Listed on LinkedIn |
-
-### Cloud Computing
-
-Azure fundamentals and cloud platform concepts.
-
-| Credential / course | Issuer | Issued | Status |
-| :--- | :--- | :--- | :--- |
-| [Microsoft Certified: Azure Fundamentals](https://www.credly.com/badges/b57e1a5d-8e53-4465-b1c7-394b789c0a8e) | Microsoft | Mar 2022 | Credly badge |
-| [Azure Cloud Computing](https://www.verzeo.com/certificateVerification?id=1986089201) | Verzeo | Jun 2022 | Credential link |
-
-### Artificial Intelligence & Productivity
-
-AI foundations, AI-assisted development, generative AI applications, responsible AI and Copilot workflows.
-
-| Credential / course | Issuer | Issued | Status |
-| :--- | :--- | :--- | :--- |
-| [Microsoft Certified: Azure AI Fundamentals](https://www.credly.com/badges/bebcd247-cf1c-48e3-b7d5-be473b938987) | Microsoft | Apr 2022 | Credly badge |
-| [Create Your First Gemini Application](https://www.credly.com/badges/7816fd3c-7905-455b-ba59-481c34e5e580) | Google Cloud | Dec 2026 | Credly badge |
-| [Build with Codex – Certificate of Completion](https://github.com/Vikram-Pagadala/Vikram-Pagadala/blob/main/credentials/build-with-codex-geeksforgeeks.png) | GeeksforGeeks · OpenAI | Not dated | Workshop completion certificate |
-| [Career Essentials in Generative AI by Microsoft and LinkedIn](https://www.linkedin.com/learning/certificates/b14f6f9664c34da3f21a4c679134221bbe0c11d65b1ecf9ed8be8bc7f5c601ba/) | Microsoft | Feb 2024 | Credential link |
-| [What Is Generative AI](https://www.linkedin.com/learning/certificates/e4724659c7007d022ebb1ba47c53b6d59693e9f42f8eb516464a06667dbae138/) | LinkedIn | Feb 2024 | Credential link |
-| [Introduction to Artificial Intelligence](https://www.linkedin.com/learning/certificates/f98ff0fe5963589466f1d8a4a513dd6ea923011f98290254afb68a718b86b2f6/) | NASBA (LinkedIn Learning) | Feb 2024 | Credential link |
-| [Generative AI The Evolution of Thoughtful Online Search](https://www.linkedin.com/learning/certificates/684c0ec856d42d8f9ff4577400e0172a383bf1c50d7ff9b86e297b2c2185f5ad/) | LinkedIn | Feb 2024 | Credential link |
-| [Ethics in the Age of Generative AI](https://www.linkedin.com/learning/certificates/79baaa44ccf9a62273e6e543ef7bd914f12e8060ba95d117a79583ac20e04bda/) | Project Management Institute (LinkedIn Learning) | Feb 2024 | Credential link |
-| [Learning Microsoft 365 Copilot](https://www.linkedin.com/learning/certificates/5e3e70a85cc7dc4f988a7f469d8742a01133516ca4144a8973bfee6b04483cf7/) | LinkedIn | Feb 2024 | Credential link |
-| [Streamlining Your Work with Copilot](https://www.linkedin.com/learning/certificates/9e65bb54a10ffae510e98124ced5a8e8f52a7f290466f84af11a26ff73ac2c83/) | LinkedIn | Feb 2024 | Credential link |
-
-### IT, Cybersecurity & Infrastructure
-
-Security foundations, hardware, emerging technologies and collaboration administration.
-
-| Credential / course | Issuer | Issued | Status |
-| :--- | :--- | :--- | :--- |
-| [Microsoft Certified: Security, Compliance, and Identity Fundamentals](https://www.credly.com/badges/8b27845f-7fee-4dfc-81bc-eb22f8a18425) | Microsoft | Apr 2022 | Credly badge |
-| [Computer Hardware Basics](https://www.credly.com/badges/ddb0b905-20b0-4294-ba0a-cd92a2d16b78) | Cisco | Aug 2023 | Credly badge |
-| [Explore Emerging Tech](https://www.credly.com/badges/5da62083-8699-46f6-82e5-f46213d2d1fb) | IBM SkillsBuild | Apr 2022 | Credly badge |
-| [Certified Ethical Hacker (CEH) — course](https://ude.my/UC-c54a27bd-3674-4525-86C1-0d438773c637) | Udemy | Mar 2021 | Course completion, not EC-Council certification |
-| [Microsoft 365 Certified: Teams Administrator Associate](https://www.credly.com/badges/80172529-38a5-40cb-a57d-0864e95f0f30) | Microsoft | Apr 2022 | Credly · expired Apr 2023 |
-
-### Web Development & Creative Design
-
-Frontend development and visual design.
-
-| Credential / course | Issuer | Issued | Status |
-| :--- | :--- | :--- | :--- |
-| [HTML, CSS, & Bootstrap](https://www.udemy.com/certificate/UC-434a65b3-52d0-4551-b1ae-3ccd0b9ae21a/) | Udemy | Feb 2023 | Credential link |
-| [Adobe Photoshop 2021](https://ude.my/UC-2168fc92-cbaf-4264-9ddd-19df49873720) | Udemy | Mar 2021 | Credential link |
-| [Adobe Photoshop 2020](https://ude.my/UC-58828da2-c25c-46e6-a14e-bff37efb23bf) | Udemy | Apr 2020 | Credential link |
-
-### Business, Entrepreneurship & Professional Development
-
-Entrepreneurship, digital marketing and professional conduct.
-
-| Credential / course | Issuer | Issued | Status |
-| :--- | :--- | :--- | :--- |
-| MSME-SIYB | Ministry of Micro, Small and Medium Enterprises | Oct 2019 | Listed on LinkedIn |
-| Ni-Msme | Ministry of Micro, Small and Medium Enterprises | Nov 2018 | Listed on LinkedIn |
-| IAB Digital Marketing and Media Foundations Certification | IAB SEA+India | Dec 2019 | Listed on LinkedIn; generic verification page |
-| Chegg Honor Code | Chegg Inc. | May 2021 | Listed on LinkedIn; course link only |
-
-*Credential names link directly to the original badge or certificate where available. Entries marked “Listed on LinkedIn” lack an individual verification link; course completions are distinct from professional certifications. Expired credentials are identified separately in their status.*
+<img src="./assets/technical-focus.svg" alt="Microsoft Fabric, Azure Data Factory, OneLake, SQL / T-SQL, Python, ETL / ELT, Lakehouse, Git" width="100%">
 
 ## Open-source portfolio
 
-Four reproducible, MIT-licensed projects with synthetic data, runnable quickstarts, automated tests and contribution guides.
-
-- **[Retail Lakehouse Pipeline](https://github.com/Vikram-Pagadala/retail-lakehouse-pipeline)** — Incremental ingestion · Bronze/Silver/Gold · idempotent retries
-- **[SQL Performance Lab](https://github.com/Vikram-Pagadala/sql-performance-lab)** — Star schema · query plans · reproducible indexing
-- **[Pipeline Reliability Monitor](https://github.com/Vikram-Pagadala/pipeline-reliability-monitor)** — Run history · retries · SLA monitoring · CSV
-- **[Data Contract Kit](https://github.com/Vikram-Pagadala/data-contract-kit)** — CSV validation · schema compatibility · drift
+| Data engineering labs | Focus |
+| :--- | :--- |
+| [Retail Lakehouse Pipeline](https://github.com/Vikram-Pagadala/retail-lakehouse-pipeline) | Incremental ingestion · Bronze/Silver/Gold · idempotent retries |
+| [SQL Performance Lab](https://github.com/Vikram-Pagadala/sql-performance-lab) | Star schema · query plans · reproducible indexing |
+| [Pipeline Reliability Monitor](https://github.com/Vikram-Pagadala/pipeline-reliability-monitor) | Run history · retries · SLA monitoring · CSV |
+| [Data Contract Kit](https://github.com/Vikram-Pagadala/data-contract-kit) | CSV validation · schema compatibility · drift |
 
 ## AI ecosystem · open-source developer tools
-
-Independent, offline Python utilities for AI development, validation and creative workflows. Every project includes tests, a quickstart, a contributor roadmap and an MIT license. No API keys or paid accounts are required.
 
 | Project | Practical use |
 | :--- | :--- |
@@ -148,70 +49,145 @@ Independent, offline Python utilities for AI development, validation and creativ
 | **[Higgsfield Motion Board](https://github.com/Vikram-Pagadala/higgsfield-motion-board)** | Camera movement, framing and pacing |
 | **[ElevenLabs Pronunciation Check](https://github.com/Vikram-Pagadala/elevenlabs-pronunciation-check)** | Pronunciation dictionary preflight |
 
-These are independent community projects, not official products or integrations of the named providers.
-
 ## Management systems · interactive portfolio
 
-Eighteen interactive applications with domain-specific dashboards, guided walkthroughs, light/dark themes and browser-local workflows. Seventeen systems also include staff, shifts, leave and illustrative payroll workflows. Each includes privacy-safe, user-initiated WhatsApp drafts: review the generic message and choose whether to send in WhatsApp. Select an app icon to explore it live.
+**18 live applications** · Browser-local sample records · Responsive dashboards · Light & dark themes
 
 <table>
 <thead><tr><th width="33%" align="center">Operations</th><th width="33%" align="center">People &amp; learning</th><th width="33%" align="center">Home, money &amp; security</th></tr></thead>
 <tbody>
 <tr>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/hospital-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/hospital-management-system/main/mark.svg" width="48" height="48" alt="Wardline logo"><br><strong>Wardline</strong></a><br><sub>Hospital</sub></td>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/school-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/school-management-system/main/mark.svg" width="48" height="48" alt="Bellgrove logo"><br><strong>Bellgrove</strong></a><br><sub>School</sub></td>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/house-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/house-management-system/main/mark.svg" width="48" height="48" alt="NestLedger logo"><br><strong>NestLedger</strong></a><br><sub>Home</sub></td>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/hospital-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/hospital-management-system/main/mark.svg" width="56" height="56" alt="Wardline logo"><br><strong>Wardline</strong></a><br><sub>Hospital</sub></td>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/school-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/school-management-system/main/mark.svg" width="56" height="56" alt="Bellgrove logo"><br><strong>Bellgrove</strong></a><br><sub>School</sub></td>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/house-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/house-management-system/main/mark.svg" width="56" height="56" alt="NestLedger logo"><br><strong>NestLedger</strong></a><br><sub>Home</sub></td>
 </tr>
 <tr>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/hotel-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/hotel-management-system/main/mark.svg" width="48" height="48" alt="Harbour House logo"><br><strong>Harbour House</strong></a><br><sub>Hotel</sub></td>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/college-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/college-management-system/main/mark.svg" width="48" height="48" alt="CampusLoom logo"><br><strong>CampusLoom</strong></a><br><sub>College</sub></td>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/real-estate-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/real-estate-management-system/main/mark.svg" width="48" height="48" alt="EstateTrail logo"><br><strong>EstateTrail</strong></a><br><sub>Real Estate</sub></td>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/hotel-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/hotel-management-system/main/mark.svg" width="56" height="56" alt="Harbour House logo"><br><strong>Harbour House</strong></a><br><sub>Hotel</sub></td>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/college-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/college-management-system/main/mark.svg" width="56" height="56" alt="CampusLoom logo"><br><strong>CampusLoom</strong></a><br><sub>College</sub></td>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/real-estate-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/real-estate-management-system/main/mark.svg" width="56" height="56" alt="EstateTrail logo"><br><strong>EstateTrail</strong></a><br><sub>Real Estate</sub></td>
 </tr>
 <tr>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/hostel-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/hostel-management-system/main/mark.svg" width="48" height="48" alt="StayNest logo"><br><strong>StayNest</strong></a><br><sub>PG &amp; Hostel</sub></td>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/learning-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/learning-management-system/main/mark.svg" width="48" height="48" alt="CourseNest logo"><br><strong>CourseNest</strong></a><br><sub>Learning</sub></td>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/credit-card-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/credit-card-management-system/main/mark.svg" width="48" height="48" alt="CardAtlas logo"><br><strong>CardAtlas</strong></a><br><sub>Cards</sub></td>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/hostel-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/hostel-management-system/main/mark.svg" width="56" height="56" alt="StayNest logo"><br><strong>StayNest</strong></a><br><sub>PG &amp; Hostel</sub></td>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/learning-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/learning-management-system/main/mark.svg" width="56" height="56" alt="CourseNest logo"><br><strong>CourseNest</strong></a><br><sub>Learning</sub></td>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/credit-card-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/credit-card-management-system/main/mark.svg" width="56" height="56" alt="CardAtlas logo"><br><strong>CardAtlas</strong></a><br><sub>Cards</sub></td>
 </tr>
 <tr>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/contractor-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/contractor-management-system/main/mark.svg" width="48" height="48" alt="SiteOps logo"><br><strong>SiteOps</strong></a><br><sub>Contractors</sub></td>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/employee-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/employee-management-system/main/mark.svg" width="48" height="48" alt="PeopleDesk logo"><br><strong>PeopleDesk</strong></a><br><sub>Employees</sub></td>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/financial-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/financial-management-system/main/mark.svg" width="48" height="48" alt="PennyScope logo"><br><strong>PennyScope</strong></a><br><sub>Finance</sub></td>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/contractor-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/contractor-management-system/main/mark.svg" width="56" height="56" alt="SiteOps logo"><br><strong>SiteOps</strong></a><br><sub>Contractors</sub></td>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/employee-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/employee-management-system/main/mark.svg" width="56" height="56" alt="PeopleDesk logo"><br><strong>PeopleDesk</strong></a><br><sub>Employees</sub></td>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/financial-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/financial-management-system/main/mark.svg" width="56" height="56" alt="PennyScope logo"><br><strong>PennyScope</strong></a><br><sub>Finance</sub></td>
 </tr>
 <tr>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/car-rental-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/car-rental-management-system/main/mark.svg" width="48" height="48" alt="AxleTrack logo"><br><strong>AxleTrack</strong></a><br><sub>Car Rental</sub></td>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/payroll-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/payroll-management-system/main/mark.svg" width="48" height="48" alt="PayLedger logo"><br><strong>PayLedger</strong></a><br><sub>Payroll</sub></td>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/loan-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/loan-management-system/main/mark.svg" width="48" height="48" alt="LoanPath logo"><br><strong>LoanPath</strong></a><br><sub>Loans</sub></td>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/car-rental-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/car-rental-management-system/main/mark.svg" width="56" height="56" alt="AxleTrack logo"><br><strong>AxleTrack</strong></a><br><sub>Car Rental</sub></td>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/payroll-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/payroll-management-system/main/mark.svg" width="56" height="56" alt="PayLedger logo"><br><strong>PayLedger</strong></a><br><sub>Payroll</sub></td>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/loan-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/loan-management-system/main/mark.svg" width="56" height="56" alt="LoanPath logo"><br><strong>LoanPath</strong></a><br><sub>Loans</sub></td>
 </tr>
 <tr>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/gym-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/gym-management-system/main/mark.svg" width="48" height="48" alt="Flexdesk logo"><br><strong>Flexdesk</strong></a><br><sub>Gym</sub></td>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/freelancer-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/freelancer-management-system/main/mark.svg" width="48" height="48" alt="Fieldwork logo"><br><strong>Fieldwork</strong></a><br><sub>Freelancers</sub></td>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/password-manager/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/password-manager/main/mark.svg" width="48" height="48" alt="KeyHarbor logo"><br><strong>KeyHarbor</strong></a><br><sub>Password Vault</sub></td>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/gym-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/gym-management-system/main/mark.svg" width="56" height="56" alt="Flexdesk logo"><br><strong>Flexdesk</strong></a><br><sub>Gym</sub></td>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/freelancer-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/freelancer-management-system/main/mark.svg" width="56" height="56" alt="Fieldwork logo"><br><strong>Fieldwork</strong></a><br><sub>Freelancers</sub></td>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/password-manager/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/password-manager/main/mark.svg" width="56" height="56" alt="KeyHarbor logo"><br><strong>KeyHarbor</strong></a><br><sub>Educational password vault</sub></td>
 </tr>
 </tbody>
 </table>
 
-All applications run locally in the browser with sample records. Do not enter real personal, clinical, student, financial or payment data. KeyHarbor is an educational, unaudited encrypted sample vault; do not use real credentials. Its WhatsApp link shares only the public project URL. Each repository welcomes feature ideas and discussion.
+## Credentials & professional development
+
+[**27 credentials**](https://www.linkedin.com/in/vikrampagadala/details/certifications/) · [**Credly badge wallet**](https://www.credly.com/users/vikram-pagadala/badges/credly)
+
+<details open>
+<summary><strong>Data Engineering &amp; Analytics · 3</strong></summary>
+
+| Credential | Issuer | Date |
+| :--- | :--- | :--- |
+| [Introduction to Databases and SQL Querying](https://skills.yourlearning.ibm.com/certificate/share/1eb0cde86cewogICJvYmplY3RUeXBlIiA6ICJBQ1RJVklUWSIsCiAgImxlYXJuZXJDTlVNIiA6ICIwOTk0NzY5UkVHIiwKICAib2JqZWN0SWQiIDogIlVSTC05NkNEM0ZGRkE4RTUiCn08c5701e481-10) | IBM | Feb 2024 |
+| [Understanding Basic SQL Syntax](https://www.coursera.org/account/accomplishments/verify/ZTRKUCL345KK) | Coursera | Jul 2023 |
+| Tableau Desktop | SmartInternz | Jul 2021 |
+
+</details>
+
+<details>
+<summary><strong>Cloud Computing · 2</strong></summary>
+
+| Credential | Issuer | Date |
+| :--- | :--- | :--- |
+| [Microsoft Certified: Azure Fundamentals](https://www.credly.com/badges/b57e1a5d-8e53-4465-b1c7-394b789c0a8e) | Microsoft | Mar 2022 |
+| [Azure Cloud Computing](https://www.verzeo.com/certificateVerification?id=1986089201) | Verzeo | Jun 2022 |
+
+</details>
+
+<details open>
+<summary><strong>Artificial Intelligence &amp; Productivity · 10</strong></summary>
+
+| Credential | Issuer | Date |
+| :--- | :--- | :--- |
+| [Microsoft Certified: Azure AI Fundamentals](https://www.credly.com/badges/bebcd247-cf1c-48e3-b7d5-be473b938987) | Microsoft | Apr 2022 |
+| [Create Your First Gemini Application](https://www.credly.com/badges/7816fd3c-7905-455b-ba59-481c34e5e580) | Google Cloud | Dec 2026 |
+| [Build with Codex – Certificate of Completion](https://github.com/Vikram-Pagadala/Vikram-Pagadala/blob/main/credentials/build-with-codex-geeksforgeeks.png) | GeeksforGeeks · OpenAI | — |
+| [Career Essentials in Generative AI by Microsoft and LinkedIn](https://www.linkedin.com/learning/certificates/b14f6f9664c34da3f21a4c679134221bbe0c11d65b1ecf9ed8be8bc7f5c601ba/) | Microsoft | Feb 2024 |
+| [What Is Generative AI](https://www.linkedin.com/learning/certificates/e4724659c7007d022ebb1ba47c53b6d59693e9f42f8eb516464a06667dbae138/) | LinkedIn | Feb 2024 |
+| [Introduction to Artificial Intelligence](https://www.linkedin.com/learning/certificates/f98ff0fe5963589466f1d8a4a513dd6ea923011f98290254afb68a718b86b2f6/) | NASBA (LinkedIn Learning) | Feb 2024 |
+| [Generative AI The Evolution of Thoughtful Online Search](https://www.linkedin.com/learning/certificates/684c0ec856d42d8f9ff4577400e0172a383bf1c50d7ff9b86e297b2c2185f5ad/) | LinkedIn | Feb 2024 |
+| [Ethics in the Age of Generative AI](https://www.linkedin.com/learning/certificates/79baaa44ccf9a62273e6e543ef7bd914f12e8060ba95d117a79583ac20e04bda/) | Project Management Institute (LinkedIn Learning) | Feb 2024 |
+| [Learning Microsoft 365 Copilot](https://www.linkedin.com/learning/certificates/5e3e70a85cc7dc4f988a7f469d8742a01133516ca4144a8973bfee6b04483cf7/) | LinkedIn | Feb 2024 |
+| [Streamlining Your Work with Copilot](https://www.linkedin.com/learning/certificates/9e65bb54a10ffae510e98124ced5a8e8f52a7f290466f84af11a26ff73ac2c83/) | LinkedIn | Feb 2024 |
+
+</details>
+
+<details>
+<summary><strong>IT, Cybersecurity &amp; Infrastructure · 5</strong></summary>
+
+| Credential | Issuer | Date |
+| :--- | :--- | :--- |
+| [Microsoft Certified: Security, Compliance, and Identity Fundamentals](https://www.credly.com/badges/8b27845f-7fee-4dfc-81bc-eb22f8a18425) | Microsoft | Apr 2022 |
+| [Computer Hardware Basics](https://www.credly.com/badges/ddb0b905-20b0-4294-ba0a-cd92a2d16b78) | Cisco | Aug 2023 |
+| [Explore Emerging Tech](https://www.credly.com/badges/5da62083-8699-46f6-82e5-f46213d2d1fb) | IBM SkillsBuild | Apr 2022 |
+| [Certified Ethical Hacker (CEH) (course)](https://ude.my/UC-c54a27bd-3674-4525-86C1-0d438773c637) | Udemy | Mar 2021 |
+| [Microsoft 365 Certified: Teams Administrator Associate](https://www.credly.com/badges/80172529-38a5-40cb-a57d-0864e95f0f30) | Microsoft | Apr 2022 · Expired Apr 2023 |
+
+</details>
+
+<details>
+<summary><strong>Web Development &amp; Creative Design · 3</strong></summary>
+
+| Credential | Issuer | Date |
+| :--- | :--- | :--- |
+| [HTML, CSS, & Bootstrap](https://www.udemy.com/certificate/UC-434a65b3-52d0-4551-b1ae-3ccd0b9ae21a/) | Udemy | Feb 2023 |
+| [Adobe Photoshop 2021](https://ude.my/UC-2168fc92-cbaf-4264-9ddd-19df49873720) | Udemy | Mar 2021 |
+| [Adobe Photoshop 2020](https://ude.my/UC-58828da2-c25c-46e6-a14e-bff37efb23bf) | Udemy | Apr 2020 |
+
+</details>
+
+<details>
+<summary><strong>Business, Entrepreneurship &amp; Professional Development · 4</strong></summary>
+
+| Credential | Issuer | Date |
+| :--- | :--- | :--- |
+| MSME-SIYB | Ministry of Micro, Small and Medium Enterprises | Oct 2019 |
+| Ni-Msme | Ministry of Micro, Small and Medium Enterprises | Nov 2018 |
+| IAB Digital Marketing and Media Foundations Certification | IAB SEA+India | Dec 2019 |
+| Chegg Honor Code | Chegg Inc. | May 2021 |
+
+</details>
 
 ## Workshops & community
 
-**Learn by building.** Start with the [hands-on workshop guide →](WORKSHOP.md). No model key or paid subscription required; bring a laptop with Git and Python 3.10+ (or work in pairs).
+<table>
+<tr><td width="50%">
+<strong>Vijayawada AI &amp; Tech Builders Meetup</strong><br>
+New Year, New Ideas<br>
+<sub>1 January 2027 · 4:00–5:30 PM IST</sub><br><br>
+<a href="https://luma.com/8no0rr00">Event registration ↗</a>
+</td><td width="50%">
+<strong>Hands-on workshop labs</strong><br>
+Data engineering · AI-assisted development · Open source<br><br>
+<a href="WORKSHOP.md">Explore the workshop guide ↗</a>
+</td></tr>
+</table>
 
-| Track | Try it |
-| :--- | :--- |
-| Data reliability | [Replay a retail data pipeline](https://github.com/Vikram-Pagadala/retail-lakehouse-pipeline) |
-| AI-assisted development | [Audit project instructions](https://github.com/Vikram-Pagadala/codex-instruction-audit) |
-| Responsible AI data | [Validate JSON outputs](https://github.com/Vikram-Pagadala/gemini-structured-output-check) and [profile local dataset metadata](https://github.com/Vikram-Pagadala/hf-dataset-card-check) |
-| First open-source contribution | [Follow the contribution workflow](WORKSHOP.md#make-a-meaningful-first-contribution) |
-
-**[Vijayawada AI & Tech Builders Meetup | New Year, New Ideas](https://luma.com/8no0rr00)**  
-1 January 2027 · 4:00–5:30 PM IST · Vijayawada · independent community meetup.  
-[All community events](https://luma.com/user/Vikram_pagadala) · [Speaker profile](https://sessionize.com/vikram-pagadala/)
+[Community events](https://luma.com/user/Vikram_pagadala) · [Speaker profile](https://sessionize.com/vikram-pagadala/)
 
 ## Open-source collaboration
 
-I welcome constructive feedback, reproducible reports and focused contributions. Here are the community improvements reviewed, tested and merged into my public project repositories.
-
-**26 merged PRs from 13 community contributors** (11 data engineering, 13 AI developer tools, 2 management systems; as of 30 December 2026). Thank you to everyone who helped improve these projects.
+**26 merged contributor pull requests** · Portfolio snapshot: 30 Dec 2026
 
 | Merged PR | Improvement | Contributor |
 | :--- | :--- | :--- |
@@ -250,21 +226,12 @@ I welcome constructive feedback, reproducible reports and focused contributions.
 
 </details>
 
-I also participate in upstream technical discussions, including [OpenAI Codex](https://github.com/openai/codex/issues/60892#issuecomment-8157735189), [OpenAI Agents SDK](https://github.com/openai/openai-agents-python/issues/7054#issuecomment-8157744964), [ElevenLabs examples](https://github.com/elevenlabs/examples/issues/267#issuecomment-8157710993), and [dbt documentation](https://github.com/dbt-labs/docs.getdbt.com/issues/8777#issuecomment-8157722204). These are discussion contributions, not claims of accepted upstream code.
+**Upstream technical discussions:** [OpenAI Codex](https://github.com/openai/codex/issues/60892#issuecomment-8157735189) · [OpenAI Agents SDK](https://github.com/openai/openai-agents-python/issues/7054#issuecomment-8157744964) · [ElevenLabs examples](https://github.com/elevenlabs/examples/issues/267#issuecomment-8157710993) · [dbt documentation](https://github.com/dbt-labs/docs.getdbt.com/issues/8777#issuecomment-8157722204)
 
 ## Contribute
 
-1. **Choose a project.** Read its README and CONTRIBUTING.md, and run the quickstart.
-2. **Find a focused task.** Check Issues for existing work and use Discussions to suggest a feature or share feedback.
-3. **Reproduce and test.** Use synthetic fixtures; include the exact commands and results in your pull request.
-4. **Open a PR.** Explain the problem, your changes, and any limitations. Small, useful contributions are welcome.
-
-**Review standard:** changes must meet the linked issue, preserve existing behavior, and pass relevant automated tests before merging.
-
-[Browse public repositories →](https://github.com/Vikram-Pagadala?tab=repositories) &nbsp;·&nbsp; [Start the workshop lab →](WORKSHOP.md)
+[Browse repositories ↗](https://github.com/Vikram-Pagadala?tab=repositories) · [Find open issues ↗](https://github.com/issues?q=is%3Aissue+is%3Aopen+user%3AVikram-Pagadala) · [Workshop guide ↗](WORKSHOP.md)
 
 ---
 
-<div align="center">
-<sub>Data engineering · Independent open source · Community learning</sub>
-</div>
+<div align="center"><sub>Data engineering · AI · Open source · Community</sub></div>
