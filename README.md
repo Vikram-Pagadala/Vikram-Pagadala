@@ -48,7 +48,7 @@ I build and support reliable data pipelines and analytics solutions, from ingest
 
 ## Credentials & professional development
 
-A collection of 26 certifications, digital badges and professional learning credentials, grouped by subject and prioritized around data engineering, cloud and AI.
+A collection of 27 certifications, digital badges and professional learning credentials, grouped by subject and prioritized around data engineering, cloud and AI.
 
 [**Credly badge wallet**](https://www.credly.com/users/vikram-pagadala/badges/credly) · [**LinkedIn licenses & certifications**](https://www.linkedin.com/in/vikrampagadala/details/certifications/)
 
@@ -73,12 +73,13 @@ Azure fundamentals and cloud platform concepts.
 
 ### Artificial Intelligence & Productivity
 
-AI foundations, generative AI applications, responsible AI and Copilot workflows.
+AI foundations, AI-assisted development, generative AI applications, responsible AI and Copilot workflows.
 
 | Credential / course | Issuer | Issued | Status |
 | :--- | :--- | :--- | :--- |
 | [Microsoft Certified: Azure AI Fundamentals](https://www.credly.com/badges/bebcd247-cf1c-48e3-b7d5-be473b938987) | Microsoft | Apr 2022 | Credly badge |
 | [Create Your First Gemini Application](https://www.credly.com/badges/7816fd3c-7905-455b-ba59-481c34e5e580) | Google Cloud | Dec 2026 | Credly badge |
+| [Build with Codex – Certificate of Completion](https://github.com/Vikram-Pagadala/Vikram-Pagadala/blob/main/credentials/build-with-codex-geeksforgeeks.png) | GeeksforGeeks · OpenAI | Not dated | Workshop completion certificate |
 | [Career Essentials in Generative AI by Microsoft and LinkedIn](https://www.linkedin.com/learning/certificates/b14f6f9664c34da3f21a4c679134221bbe0c11d65b1ecf9ed8be8bc7f5c601ba/) | Microsoft | Feb 2024 | Credential link |
 | [What Is Generative AI](https://www.linkedin.com/learning/certificates/e4724659c7007d022ebb1ba47c53b6d59693e9f42f8eb516464a06667dbae138/) | LinkedIn | Feb 2024 | Credential link |
 | [Introduction to Artificial Intelligence](https://www.linkedin.com/learning/certificates/f98ff0fe5963589466f1d8a4a513dd6ea923011f98290254afb68a718b86b2f6/) | NASBA (LinkedIn Learning) | Feb 2024 | Credential link |
