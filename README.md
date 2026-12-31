@@ -20,7 +20,7 @@
 
 Data Engineer · Microsoft Fabric · Azure · SQL & Python · Open-source maintainer · Community organizer
 
-<a href="https://github.com/Vikram-Pagadala?tab=repositories"><img src="./assets/portfolio-dashboard.svg" alt="33 public repositories · 31 featured projects · 27 credentials · 26 merged community PRs (30 December 2026); 4 data labs, 9 AI tools, 18 management apps" width="100%"></a>
+<a href="https://github.com/Vikram-Pagadala?tab=repositories"><img src="./assets/portfolio-dashboard.svg" alt="34 public repositories · 32 featured projects · 27 credentials · 26 merged community PRs (31 December 2026); 4 data labs, 9 AI tools, 19 management apps" width="100%"></a>
 
 ## Technical focus
 
@@ -51,7 +51,7 @@ Data Engineer · Microsoft Fabric · Azure · SQL & Python · Open-source mainta
 
 ## Management systems · interactive portfolio
 
-**18 live applications** · Browser-local sample records · Responsive dashboards · Light & dark themes
+**19 live applications** · Browser-local sample records · Responsive dashboards · Light & dark themes
 
 <table>
 <thead><tr><th width="33%" align="center">Operations</th><th width="33%" align="center">People &amp; learning</th><th width="33%" align="center">Home, money &amp; security</th></tr></thead>
@@ -85,6 +85,11 @@ Data Engineer · Microsoft Fabric · Azure · SQL & Python · Open-source mainta
 <td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/gym-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/gym-management-system/main/mark.svg" width="56" height="56" alt="Flexdesk logo"><br><strong>Flexdesk</strong></a><br><sub>Gym</sub></td>
 <td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/freelancer-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/freelancer-management-system/main/mark.svg" width="56" height="56" alt="Fieldwork logo"><br><strong>Fieldwork</strong></a><br><sub>Freelancers</sub></td>
 <td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/password-manager/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/password-manager/main/mark.svg" width="56" height="56" alt="KeyHarbor logo"><br><strong>KeyHarbor</strong></a><br><sub>Educational password vault</sub></td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/dental-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/dental-management-system/main/mark.svg" width="56" height="56" alt="Dentora logo"><br><strong>Dentora</strong></a><br><sub>Dental practice</sub></td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </tbody>
 </table>
