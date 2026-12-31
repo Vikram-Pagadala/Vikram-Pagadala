@@ -20,7 +20,7 @@
 
 Data Engineer · Microsoft Fabric · Azure · SQL & Python · Open-source maintainer · Community organizer
 
-<a href="https://github.com/Vikram-Pagadala?tab=repositories"><img src="./assets/portfolio-dashboard.svg" alt="34 public repositories · 32 featured projects · 27 credentials · 26 merged community PRs (31 December 2026); 4 data labs, 9 AI tools, 19 management apps" width="100%"></a>
+<a href="https://github.com/Vikram-Pagadala?tab=repositories"><img src="./assets/portfolio-dashboard.svg" alt="36 public repositories · 33 featured projects · 27 credentials · 26 merged community PRs (31 December 2026); 4 data labs, 9 AI tools, 20 management apps" width="100%"></a>
 
 ## Technical focus
 
@@ -51,45 +51,40 @@ Data Engineer · Microsoft Fabric · Azure · SQL & Python · Open-source mainta
 
 ## Management systems · interactive portfolio
 
-**19 live applications** · Browser-local sample records · Responsive dashboards · Light & dark themes
+**20 live applications** · Browser-local sample records · Responsive dashboards · Light & dark themes
 
 <table>
-<thead><tr><th width="33%" align="center">Operations</th><th width="33%" align="center">People &amp; learning</th><th width="33%" align="center">Home, money &amp; security</th></tr></thead>
+<thead><tr><th width="25%" align="center">Health &amp; learning</th><th width="25%" align="center">Workforce &amp; IT</th><th width="25%" align="center">Property &amp; lifestyle</th><th width="25%" align="center">Mobility, money &amp; security</th></tr></thead>
 <tbody>
 <tr>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/hospital-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/hospital-management-system/main/mark.svg" width="56" height="56" alt="Wardline logo"><br><strong>Wardline</strong></a><br><sub>Hospital</sub></td>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/school-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/school-management-system/main/mark.svg" width="56" height="56" alt="Bellgrove logo"><br><strong>Bellgrove</strong></a><br><sub>School</sub></td>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/house-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/house-management-system/main/mark.svg" width="56" height="56" alt="NestLedger logo"><br><strong>NestLedger</strong></a><br><sub>Home</sub></td>
+<td align="center" valign="middle" width="25%"><a href="https://vikram-pagadala.github.io/hospital-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/hospital-management-system/main/mark.svg" width="48" height="48" alt="Wardline logo"><br><strong>Wardline</strong></a><br><sub>Hospital</sub></td>
+<td align="center" valign="middle" width="25%"><a href="https://vikram-pagadala.github.io/it-asset-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/it-asset-management-system/main/mark.svg" width="48" height="48" alt="AssetGrid logo"><br><strong>AssetGrid</strong></a><br><sub>IT assets &amp; checklists</sub></td>
+<td align="center" valign="middle" width="25%"><a href="https://vikram-pagadala.github.io/hotel-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/hotel-management-system/main/mark.svg" width="48" height="48" alt="Harbour House logo"><br><strong>Harbour House</strong></a><br><sub>Hotel</sub></td>
+<td align="center" valign="middle" width="25%"><a href="https://vikram-pagadala.github.io/car-rental-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/car-rental-management-system/main/mark.svg" width="48" height="48" alt="AxleTrack logo"><br><strong>AxleTrack</strong></a><br><sub>Car Rental</sub></td>
 </tr>
 <tr>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/hotel-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/hotel-management-system/main/mark.svg" width="56" height="56" alt="Harbour House logo"><br><strong>Harbour House</strong></a><br><sub>Hotel</sub></td>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/college-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/college-management-system/main/mark.svg" width="56" height="56" alt="CampusLoom logo"><br><strong>CampusLoom</strong></a><br><sub>College</sub></td>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/real-estate-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/real-estate-management-system/main/mark.svg" width="56" height="56" alt="EstateTrail logo"><br><strong>EstateTrail</strong></a><br><sub>Real Estate</sub></td>
+<td align="center" valign="middle" width="25%"><a href="https://vikram-pagadala.github.io/dental-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/dental-management-system/main/mark.svg" width="48" height="48" alt="Dentora logo"><br><strong>Dentora</strong></a><br><sub>Dental practice</sub></td>
+<td align="center" valign="middle" width="25%"><a href="https://vikram-pagadala.github.io/employee-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/employee-management-system/main/mark.svg" width="48" height="48" alt="PeopleDesk logo"><br><strong>PeopleDesk</strong></a><br><sub>Employees</sub></td>
+<td align="center" valign="middle" width="25%"><a href="https://vikram-pagadala.github.io/hostel-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/hostel-management-system/main/mark.svg" width="48" height="48" alt="StayNest logo"><br><strong>StayNest</strong></a><br><sub>PG &amp; Hostel</sub></td>
+<td align="center" valign="middle" width="25%"><a href="https://vikram-pagadala.github.io/credit-card-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/credit-card-management-system/main/mark.svg" width="48" height="48" alt="CardAtlas logo"><br><strong>CardAtlas</strong></a><br><sub>Cards</sub></td>
 </tr>
 <tr>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/hostel-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/hostel-management-system/main/mark.svg" width="56" height="56" alt="StayNest logo"><br><strong>StayNest</strong></a><br><sub>PG &amp; Hostel</sub></td>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/learning-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/learning-management-system/main/mark.svg" width="56" height="56" alt="CourseNest logo"><br><strong>CourseNest</strong></a><br><sub>Learning</sub></td>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/credit-card-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/credit-card-management-system/main/mark.svg" width="56" height="56" alt="CardAtlas logo"><br><strong>CardAtlas</strong></a><br><sub>Cards</sub></td>
+<td align="center" valign="middle" width="25%"><a href="https://vikram-pagadala.github.io/school-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/school-management-system/main/mark.svg" width="48" height="48" alt="Bellgrove logo"><br><strong>Bellgrove</strong></a><br><sub>School</sub></td>
+<td align="center" valign="middle" width="25%"><a href="https://vikram-pagadala.github.io/payroll-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/payroll-management-system/main/mark.svg" width="48" height="48" alt="PayLedger logo"><br><strong>PayLedger</strong></a><br><sub>Payroll</sub></td>
+<td align="center" valign="middle" width="25%"><a href="https://vikram-pagadala.github.io/real-estate-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/real-estate-management-system/main/mark.svg" width="48" height="48" alt="EstateTrail logo"><br><strong>EstateTrail</strong></a><br><sub>Real Estate</sub></td>
+<td align="center" valign="middle" width="25%"><a href="https://vikram-pagadala.github.io/financial-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/financial-management-system/main/mark.svg" width="48" height="48" alt="PennyScope logo"><br><strong>PennyScope</strong></a><br><sub>Finance</sub></td>
 </tr>
 <tr>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/contractor-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/contractor-management-system/main/mark.svg" width="56" height="56" alt="SiteOps logo"><br><strong>SiteOps</strong></a><br><sub>Contractors</sub></td>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/employee-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/employee-management-system/main/mark.svg" width="56" height="56" alt="PeopleDesk logo"><br><strong>PeopleDesk</strong></a><br><sub>Employees</sub></td>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/financial-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/financial-management-system/main/mark.svg" width="56" height="56" alt="PennyScope logo"><br><strong>PennyScope</strong></a><br><sub>Finance</sub></td>
+<td align="center" valign="middle" width="25%"><a href="https://vikram-pagadala.github.io/college-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/college-management-system/main/mark.svg" width="48" height="48" alt="CampusLoom logo"><br><strong>CampusLoom</strong></a><br><sub>College</sub></td>
+<td align="center" valign="middle" width="25%"><a href="https://vikram-pagadala.github.io/freelancer-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/freelancer-management-system/main/mark.svg" width="48" height="48" alt="Fieldwork logo"><br><strong>Fieldwork</strong></a><br><sub>Freelancers</sub></td>
+<td align="center" valign="middle" width="25%"><a href="https://vikram-pagadala.github.io/house-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/house-management-system/main/mark.svg" width="48" height="48" alt="NestLedger logo"><br><strong>NestLedger</strong></a><br><sub>Home</sub></td>
+<td align="center" valign="middle" width="25%"><a href="https://vikram-pagadala.github.io/loan-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/loan-management-system/main/mark.svg" width="48" height="48" alt="LoanPath logo"><br><strong>LoanPath</strong></a><br><sub>Loans</sub></td>
 </tr>
 <tr>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/car-rental-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/car-rental-management-system/main/mark.svg" width="56" height="56" alt="AxleTrack logo"><br><strong>AxleTrack</strong></a><br><sub>Car Rental</sub></td>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/payroll-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/payroll-management-system/main/mark.svg" width="56" height="56" alt="PayLedger logo"><br><strong>PayLedger</strong></a><br><sub>Payroll</sub></td>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/loan-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/loan-management-system/main/mark.svg" width="56" height="56" alt="LoanPath logo"><br><strong>LoanPath</strong></a><br><sub>Loans</sub></td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/gym-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/gym-management-system/main/mark.svg" width="56" height="56" alt="Flexdesk logo"><br><strong>Flexdesk</strong></a><br><sub>Gym</sub></td>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/freelancer-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/freelancer-management-system/main/mark.svg" width="56" height="56" alt="Fieldwork logo"><br><strong>Fieldwork</strong></a><br><sub>Freelancers</sub></td>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/password-manager/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/password-manager/main/mark.svg" width="56" height="56" alt="KeyHarbor logo"><br><strong>KeyHarbor</strong></a><br><sub>Educational password vault</sub></td>
-</tr>
-<tr>
-<td align="center" valign="middle" width="33%"><a href="https://vikram-pagadala.github.io/dental-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/dental-management-system/main/mark.svg" width="56" height="56" alt="Dentora logo"><br><strong>Dentora</strong></a><br><sub>Dental practice</sub></td>
-<td width="33%"></td>
-<td width="33%"></td>
+<td align="center" valign="middle" width="25%"><a href="https://vikram-pagadala.github.io/learning-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/learning-management-system/main/mark.svg" width="48" height="48" alt="CourseNest logo"><br><strong>CourseNest</strong></a><br><sub>Learning</sub></td>
+<td align="center" valign="middle" width="25%"><a href="https://vikram-pagadala.github.io/contractor-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/contractor-management-system/main/mark.svg" width="48" height="48" alt="SiteOps logo"><br><strong>SiteOps</strong></a><br><sub>Contractors</sub></td>
+<td align="center" valign="middle" width="25%"><a href="https://vikram-pagadala.github.io/gym-management-system/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/gym-management-system/main/mark.svg" width="48" height="48" alt="Flexdesk logo"><br><strong>Flexdesk</strong></a><br><sub>Gym</sub></td>
+<td align="center" valign="middle" width="25%"><a href="https://vikram-pagadala.github.io/password-manager/"><img src="https://raw.githubusercontent.com/Vikram-Pagadala/password-manager/main/mark.svg" width="48" height="48" alt="KeyHarbor logo"><br><strong>KeyHarbor</strong></a><br><sub>Educational password vault</sub></td>
 </tr>
 </tbody>
 </table>
