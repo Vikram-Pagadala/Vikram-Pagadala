@@ -20,7 +20,7 @@
 
 Data Engineer · Microsoft Fabric · Azure · SQL & Python · Open-source maintainer · Community organizer
 
-<a href="https://github.com/Vikram-Pagadala?tab=repositories"><img src="./assets/portfolio-dashboard.svg" alt="36 public repositories · 33 featured projects · 27 credentials · 26 merged community PRs (31 December 2026); 4 data labs, 9 AI tools, 20 management apps" width="100%"></a>
+<a href="https://github.com/Vikram-Pagadala?tab=repositories"><img src="./assets/portfolio-dashboard.svg" alt="36 public repositories · 33 featured projects · 27 credentials · 31 merged community PRs (2 January 2027); 4 data labs, 9 AI tools, 20 management apps" width="100%"></a>
 
 ## Technical focus
 
@@ -187,22 +187,27 @@ Data engineering · AI-assisted development · Open source<br><br>
 
 ## Open-source collaboration
 
-**26 merged contributor pull requests** · Portfolio snapshot: 30 Dec 2026
+**31 merged contributor pull requests** · PR snapshot: 2 Jan 2027
 
 | Merged PR | Improvement | Contributor |
 | :--- | :--- | :--- |
+| [AxleTrack #7](https://github.com/Vikram-Pagadala/car-rental-management-system/pull/7) | Reservation boundaries, cancellations and overdue return regression tests | [@Eljees](https://github.com/Eljees) |
+| [Higgsfield Motion Board #5](https://github.com/Vikram-Pagadala/higgsfield-motion-board/pull/5) | Document framing and camera pace with a five-shot railway board | [@ImAnand007](https://github.com/ImAnand007) |
+| [Runway Shot Continuity #4](https://github.com/Vikram-Pagadala/runway-shot-continuity/pull/4) | Collect independent shot-plan errors and preserve normalized scene warnings | [@GodBoii](https://github.com/GodBoii) |
+| [Grok Evidence Ledger #4](https://github.com/Vikram-Pagadala/grok-evidence-ledger/pull/4) | Export claim reviews as CSV with formula-like note safeguards | [@GodBoii](https://github.com/GodBoii) |
+| [Pipeline Reliability Monitor #10](https://github.com/Vikram-Pagadala/pipeline-reliability-monitor/pull/10) | Report per-pipeline logical run, retry and success breakdowns | [@GodBoii](https://github.com/GodBoii) |
 | [Retail Lakehouse Pipeline #8](https://github.com/Vikram-Pagadala/retail-lakehouse-pipeline/pull/8) | Add date-range and exact category report filters | [@MakaBaka67](https://github.com/MakaBaka67) |
+
+<details>
+<summary>More merged community contributions (25)</summary>
+
+| Merged PR | Improvement | Contributor |
+| :--- | :--- | :--- |
 | [SQL Performance Lab #7](https://github.com/Vikram-Pagadala/sql-performance-lab/pull/7) | Compare independent single-column and composite index trials | [@MakaBaka67](https://github.com/MakaBaka67) |
 | [Gemini Structured Output Check #4](https://github.com/Vikram-Pagadala/gemini-structured-output-check/pull/4) | Add opt-in property coverage for saved JSON and NDJSON responses | [@Eljees](https://github.com/Eljees) |
 | [NestLedger #7](https://github.com/Vikram-Pagadala/house-management-system/pull/7) | Filter maintenance history by calendar month and room | [@Pybsama](https://github.com/Pybsama) |
 | [CardAtlas #7](https://github.com/Vikram-Pagadala/credit-card-management-system/pull/7) | Check that an invalid saved entry discards the entire partial replay | [@MakaBaka67](https://github.com/MakaBaka67) |
 | [Claude Hook Inspector #3](https://github.com/Vikram-Pagadala/claude-hook-inspector/pull/3) | filter displayed findings without changing validation | [@Hiue259](https://github.com/Hiue259) |
-
-<details>
-<summary>More merged community contributions (20)</summary>
-
-| Merged PR | Improvement | Contributor |
-| :--- | :--- | :--- |
 | [Codex Instruction Audit #4](https://github.com/Vikram-Pagadala/codex-instruction-audit/pull/4) | export SARIF review findings | [@Hiue259](https://github.com/Hiue259) |
 | [Cursor Rule Audit #4](https://github.com/Vikram-Pagadala/cursor-rule-audit/pull/4) | Document glob examples and verify matching behavior | [@Nameisharisai](https://github.com/Nameisharisai) |
 | [HF Dataset Card Check #4](https://github.com/Vikram-Pagadala/hf-dataset-card-check/pull/4) | Profile explicitly supplied shards with one row limit per split | [@GodBoii](https://github.com/GodBoii) |
